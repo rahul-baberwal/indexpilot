@@ -1,25 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>IndexPilot — Instant Google &amp; Bing Indexing Tool</title>
-<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-<link rel="shortcut icon" href="/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-title" content="IndexPilot" />
-<link rel="manifest" href="/site.webmanifest" />
-<meta name="description" content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow. 100% private, client-side, local-first search indexing tool."/>
-<meta property="og:title" content="IndexPilot — Instant Google &amp; Bing Indexing Tool"/>
-<meta property="og:description" content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow. 100% private, client-side, local-first search indexing tool."/>
-<meta property="og:type" content="website"/>
-<meta property="og:url" content="https://indexpilot.rahulbaberwal.com/"/>
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="IndexPilot — Instant Google &amp; Bing Indexing Tool"/>
-<meta name="twitter:description" content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow. 100% private, client-side, local-first search indexing tool."/>
 
-<!-- Structured Data (JSON-LD) -->
-<script type="application/ld+json">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>IndexPilot — Instant Google &amp; Bing Indexing Tool</title>
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="IndexPilot" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="description"
+    content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow. 100% private, client-side, local-first search indexing tool." />
+  <meta property="og:title" content="IndexPilot — Instant Google &amp; Bing Indexing Tool" />
+  <meta property="og:description"
+    content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow. 100% private, client-side, local-first search indexing tool." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://indexpilot.rahulbaberwal.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IndexPilot — Instant Google &amp; Bing Indexing Tool" />
+  <meta name="twitter:description"
+    content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow. 100% private, client-side, local-first search indexing tool." />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
@@ -43,7 +47,7 @@
 }
 </script>
 
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -84,557 +88,1084 @@
 }
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
 
-:root{
-  --bg-canvas:   #F6F5F0;
-  --bg-surface:  #FFFFFF;
-  --bg-rail:     #EFECE4;
-  --bg-well:     #F1EFE8;
-  --bg-terminal: #141518;
-  --ink:         #121316;
-  --ink-2:       #4E5159;
-  --ink-3:       #83868F;
-  --line:        #E2DFD7;
-  --line-strong: #CCC8BC;
-  --accent:      #E04F26;
-  --accent-hover:#C8401A;
-  --accent-bg:   rgba(224,79,38,.08);
-  --accent-bd:   rgba(224,79,38,.25);
-  --green:       #157F4B;
-  --green-bg:    rgba(21,127,75,.08);
-  --green-bd:    rgba(21,127,75,.25);
-  --blue:        #1D4ED8;
-  --r:           6px;
-  --rl:          10px;
-  --rxl:         14px;
-  --font:        'Plus Jakarta Sans', -apple-system, sans-serif;
-  --mono:        'JetBrains Mono', monospace;
-  --head:        'Bricolage Grotesque', sans-serif;
-  --serif:       'Instrument Serif', Georgia, serif;
-  --shadow-sm:   0 1px 2px rgba(18,19,22,.04);
-  --shadow-md:   0 8px 24px rgba(18,19,22,.06);
-  --shadow-lg:   0 20px 48px rgba(18,19,22,.12);
-}
+    :root {
+      --bg-canvas: #F6F5F0;
+      --bg-surface: #FFFFFF;
+      --bg-rail: #EFECE4;
+      --bg-well: #F1EFE8;
+      --bg-terminal: #141518;
+      --ink: #121316;
+      --ink-2: #4E5159;
+      --ink-3: #83868F;
+      --line: #E2DFD7;
+      --line-strong: #CCC8BC;
+      --accent: #E04F26;
+      --accent-hover: #C8401A;
+      --accent-bg: rgba(224, 79, 38, .08);
+      --accent-bd: rgba(224, 79, 38, .25);
+      --green: #157F4B;
+      --green-bg: rgba(21, 127, 75, .08);
+      --green-bd: rgba(21, 127, 75, .25);
+      --blue: #1D4ED8;
+      --r: 6px;
+      --rl: 10px;
+      --rxl: 14px;
+      --font: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+      --head: 'Bricolage Grotesque', sans-serif;
+      --serif: 'Instrument Serif', Georgia, serif;
+      --shadow-sm: 0 1px 2px rgba(18, 19, 22, .04);
+      --shadow-md: 0 8px 24px rgba(18, 19, 22, .06);
+      --shadow-lg: 0 20px 48px rgba(18, 19, 22, .12);
+    }
 
-html{scroll-behavior:smooth}
-body{
-  font-family:var(--font);
-  background:var(--bg-canvas);
-  color:var(--ink);
-  min-height:100vh;
-  overflow-x:hidden;
-  line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-}
+    html {
+      scroll-behavior: smooth
+    }
 
-.container{max-width:1160px;margin:0 auto;padding:0 32px}
+    body {
+      font-family: var(--font);
+      background: var(--bg-canvas);
+      color: var(--ink);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
 
-/* ── Header ── */
-header{
-  height:68px;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:0 32px;
-  border-bottom:1px solid var(--line);
-  background:rgba(246,245,240,.9);
-  backdrop-filter:blur(10px);
-  position:sticky;top:0;z-index:100;
-}
-.header-inner{
-  max-width:1160px;width:100%;margin:0 auto;
-  display:flex;align-items:center;justify-content:space-between;
-}
-.logo{
-  display:flex;align-items:center;gap:10px;
-  text-decoration:none;color:var(--ink);
-}
-.logo-text{
-  font-family:var(--head);font-size:19px;font-weight:700;
-  letter-spacing:-.02em;
-}
-.logo-tag{
-  font-family:var(--mono);font-size:10px;color:var(--ink-3);
-  border:1px solid var(--line-strong);border-radius:4px;
-  padding:1px 6px;margin-left:2px;
-}
-nav{display:flex;align-items:center;gap:24px}
-nav a{
-  color:var(--ink-2);text-decoration:none;
-  font-size:13.5px;font-weight:500;transition:color .15s;
-}
-nav a:hover{color:var(--ink)}
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 32px
+    }
 
-/* ── Buttons ── */
-.btn{
-  display:inline-flex;align-items:center;gap:8px;
-  border-radius:var(--r);font-size:13.5px;font-weight:600;
-  padding:11px 22px;cursor:pointer;text-decoration:none;
-  transition:all .15s;border:1px solid var(--line-strong);
-  font-family:var(--font);
-}
-.btn.primary{
-  background:var(--accent);border-color:var(--accent);color:#FFFFFF;
-  box-shadow:0 2px 12px rgba(224,79,38,.24);
-}
-.btn.primary:hover{
-  background:var(--accent-hover);border-color:var(--accent-hover);
-  box-shadow:0 6px 20px rgba(224,79,38,.32);
-  transform:translateY(-1px);
-}
-.btn.secondary{
-  background:var(--bg-surface);color:var(--ink);
-  box-shadow:var(--shadow-sm);
-}
-.btn.secondary:hover{background:var(--bg-well);border-color:var(--ink-3)}
-.btn.nav-cta{padding:7px 14px;font-size:12.5px}
+    /* ── Header ── */
+    header {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 32px;
+      border-bottom: 1px solid var(--line);
+      background: rgba(246, 245, 240, .9);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
 
-/* ── Hero (Asymmetric Split) ── */
-.hero{
-  padding:72px 0 64px;
-  border-bottom:1px solid var(--line);
-}
-.hero-grid{
-  display:grid;
-  grid-template-columns:1.15fr 0.95fr;
-  gap:48px;
-  align-items:center;
-}
-.hero-eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  font-family:var(--mono);font-size:11px;font-weight:500;
-  letter-spacing:.08em;text-transform:uppercase;
-  color:var(--accent);
-  margin-bottom:20px;
-}
-.eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.hero h1{
-  font-family:var(--head);
-  font-size:clamp(38px, 4.6vw, 56px);
-  font-weight:800;line-height:1.06;
-  letter-spacing:-.035em;
-  color:var(--ink);
-  margin-bottom:20px;
-}
-.hero h1 em{
-  font-family:var(--serif);
-  font-style:italic;
-  font-weight:400;
-  color:var(--accent);
-  letter-spacing:-.01em;
-}
-.hero-lead{
-  font-size:16.5px;color:var(--ink-2);
-  max-width:520px;margin-bottom:32px;line-height:1.65;
-}
-.btn-group{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+    .header-inner {
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
 
-.privacy-strip{
-  display:flex;align-items:flex-start;gap:12px;
-  padding:14px 16px;
-  background:var(--bg-surface);
-  border:1px solid var(--line);
-  border-left:3px solid var(--green);
-  border-radius:var(--r);
-  max-width:520px;
-}
-.privacy-strip svg{width:17px;height:17px;color:var(--green);flex-shrink:0;margin-top:2px}
-.privacy-strip-title{font-family:var(--head);font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:2px}
-.privacy-strip p{font-size:12.5px;color:var(--ink-2);line-height:1.5;margin:0}
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
 
-/* ── Live Dispatch Ledger (Hero Right) ── */
-.dispatch-card{
-  background:var(--bg-terminal);
-  border:1px solid #262830;
-  border-radius:var(--rxl);
-  box-shadow:var(--shadow-lg);
-  overflow:hidden;
-  color:#E8E6DF;
-}
-.dispatch-hd{
-  display:flex;align-items:center;justify-content:space-between;
-  padding:13px 18px;
-  border-bottom:1px solid #24262E;
-  background:#191B20;
-}
-.dispatch-dots{display:flex;gap:6px;align-items:center}
-.dispatch-dots span{width:8px;height:8px;border-radius:50%;background:#343742}
-.dispatch-dots span:first-child{background:#E04F26}
-.dispatch-title{font-family:var(--mono);font-size:11px;color:#9B9DA6;letter-spacing:.04em}
-.dispatch-status{
-  font-family:var(--mono);font-size:10px;color:#5EE39C;
-  background:rgba(94,227,156,.1);border:1px solid rgba(94,227,156,.25);
-  padding:2px 8px;border-radius:4px;
-}
-.dispatch-body{padding:18px;font-family:var(--mono);font-size:11.5px;line-height:1.75}
-.dispatch-row{
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
-  padding:8px 10px;border-radius:6px;
-  background:rgba(255,255,255,.025);
-  border:1px solid rgba(255,255,255,.05);
-  margin-bottom:8px;
-}
-.dispatch-row:last-child{margin-bottom:0}
-.dispatch-url{color:#E8E6DF;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.dispatch-code{font-size:10.5px;padding:1px 6px;border-radius:3px;flex-shrink:0}
-.dispatch-code.ok{color:#5EE39C;background:rgba(94,227,156,.12)}
-.dispatch-code.info{color:#FF8B6B;background:rgba(224,79,38,.15)}
-.dispatch-meta{
-  margin-top:14px;padding-top:12px;
-  border-top:1px dashed #2A2D36;
-  display:flex;justify-content:space-between;
-  font-size:10.5px;color:#83868F;
-}
+    .logo-text {
+      font-family: var(--head);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -.02em;
+    }
 
-/* ── Features Matrix (Architectural 2x2) ── */
-.section-block{padding:80px 0;border-bottom:1px solid var(--line)}
-.section-hd{
-  display:flex;align-items:flex-end;justify-content:space-between;
-  gap:24px;margin-bottom:40px;flex-wrap:wrap;
-}
-.section-kicker{
-  font-family:var(--mono);font-size:11px;font-weight:500;
-  letter-spacing:.08em;text-transform:uppercase;color:var(--accent);
-  margin-bottom:8px;
-}
-.section-hd h2{
-  font-family:var(--head);font-size:clamp(26px,3vw,34px);
-  font-weight:700;letter-spacing:-.025em;line-height:1.15;
-}
-.section-hd p{color:var(--ink-2);font-size:14.5px;max-width:420px}
+    .logo-tag {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--ink-3);
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      padding: 1px 6px;
+      margin-left: 2px;
+    }
 
-.matrix-grid{
-  display:grid;grid-template-columns:repeat(2,1fr);
-  background:var(--bg-surface);
-  border:1px solid var(--line);
-  border-radius:var(--rxl);
-  overflow:hidden;
-  box-shadow:var(--shadow-sm);
-}
-.matrix-cell{
-  padding:32px;
-  border-right:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-  transition:background .15s;
-}
-.matrix-cell:nth-child(2n){border-right:none}
-.matrix-cell:nth-last-child(-n+2){border-bottom:none}
-.matrix-cell:hover{background:var(--bg-well)}
-.matrix-num{
-  font-family:var(--mono);font-size:11px;font-weight:500;
-  color:var(--accent);margin-bottom:14px;display:block;
-}
-.matrix-cell h3{
-  font-family:var(--head);font-size:19px;font-weight:700;
-  margin-bottom:8px;letter-spacing:-.015em;
-}
-.matrix-cell p{font-size:14px;color:var(--ink-2);line-height:1.65}
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px
+    }
 
-/* ── Privacy Architecture Section ── */
-.privacy-grid{
-  display:grid;grid-template-columns:1.15fr 0.95fr;
-  gap:56px;align-items:center;
-}
-.privacy-left h2{
-  font-family:var(--head);font-size:clamp(26px,3vw,34px);
-  font-weight:700;letter-spacing:-.025em;line-height:1.15;
-  margin-bottom:16px;
-}
-.privacy-left p{color:var(--ink-2);font-size:15px;margin-bottom:24px;line-height:1.65}
-.privacy-list{list-style:none;display:flex;flex-direction:column;gap:12px}
-.privacy-list li{
-  display:flex;align-items:center;gap:10px;
-  font-size:14px;color:var(--ink);
-}
-.privacy-list li svg{color:var(--green);width:16px;height:16px;flex-shrink:0}
+    nav a {
+      color: var(--ink-2);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: color .15s;
+    }
 
-.flow-diagram{
-  background:var(--bg-surface);
-  border:1px solid var(--line-strong);
-  border-radius:var(--rxl);
-  padding:24px;
-  font-family:var(--mono);font-size:12px;
-  box-shadow:var(--shadow-md);
-}
-.flow-box{
-  border:1px solid var(--line-strong);
-  background:var(--bg-well);
-  border-radius:var(--r);
-  padding:14px 16px;text-align:center;
-  color:var(--ink);font-weight:500;
-}
-.flow-box.accent-box{
-  border-color:var(--accent-bd);
-  background:var(--accent-bg);
-  color:var(--accent);
-}
-.flow-box.green-box{
-  border-color:var(--green-bd);
-  background:var(--green-bg);
-  color:var(--green);
-}
-.flow-arrow{
-  text-align:center;color:var(--ink-3);
-  padding:10px 0;font-size:11px;
-}
+    nav a:hover {
+      color: var(--ink)
+    }
 
-/* ── FAQ Section ── */
-.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.faq-item{
-  background:var(--bg-surface);
-  border:1px solid var(--line);
-  border-radius:var(--rl);
-  padding:24px;
-  box-shadow:var(--shadow-sm);
-}
-.faq-item h3{
-  font-family:var(--head);font-size:16px;font-weight:700;
-  margin-bottom:8px;color:var(--ink);
-}
-.faq-item p{font-size:13.5px;color:var(--ink-2);line-height:1.65}
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: var(--r);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 11px 22px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all .15s;
+      border: 1px solid var(--line-strong);
+      font-family: var(--font);
+    }
 
-/* ── Footer ── */
-footer{padding:48px 0;background:var(--bg-rail)}
-.footer-inner{
-  display:flex;align-items:center;justify-content:space-between;
-  flex-wrap:wrap;gap:20px;
-}
-.footer-meta{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 2px 12px rgba(224, 79, 38, .24);
+    }
 
-/* ── Responsive ── */
-@media(max-width:900px){
-  .hero-grid,.privacy-grid{grid-template-columns:1fr;gap:36px}
-  .matrix-grid,.faq-grid{grid-template-columns:1fr}
-  .matrix-cell{border-right:none}
-  .matrix-cell:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
-  .matrix-cell:last-child{border-bottom:none}
-}
-@media(max-width:640px){
-  header{padding:0 18px}
-  .container{padding:0 18px}
-  nav a:not(.btn){display:none}
-  .hero{padding:48px 0}
-  .section-block{padding:56px 0}
-}
-</style>
+    .btn.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      box-shadow: 0 6px 20px rgba(224, 79, 38, .32);
+      transform: translateY(-1px);
+    }
+
+    .btn.secondary {
+      background: var(--bg-surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn.secondary:hover {
+      background: var(--bg-well);
+      border-color: var(--ink-3)
+    }
+
+    .btn.nav-cta {
+      padding: 7px 14px;
+      font-size: 12.5px
+    }
+
+    /* ── Hero (Asymmetric Split) ── */
+    .hero {
+      padding: 72px 0 64px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent)
+    }
+
+    .hero h1 {
+      font-family: var(--head);
+      font-size: clamp(38px, 4.6vw, 56px);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -.035em;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+      letter-spacing: -.01em;
+    }
+
+    .hero-lead {
+      font-size: 16.5px;
+      color: var(--ink-2);
+      max-width: 520px;
+      margin-bottom: 32px;
+      line-height: 1.65;
+    }
+
+    .btn-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px
+    }
+
+    .privacy-strip {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--bg-surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--green);
+      border-radius: var(--r);
+      max-width: 520px;
+    }
+
+    .privacy-strip svg {
+      width: 17px;
+      height: 17px;
+      color: var(--green);
+      flex-shrink: 0;
+      margin-top: 2px
+    }
+
+    .privacy-strip-title {
+      font-family: var(--head);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 2px
+    }
+
+    .privacy-strip p {
+      font-size: 12.5px;
+      color: var(--ink-2);
+      line-height: 1.5;
+      margin: 0
+    }
+
+    /* ── Live Dispatch Ledger (Hero Right) ── */
+    .dispatch-card {
+      background: var(--bg-terminal);
+      border: 1px solid #262830;
+      border-radius: var(--rxl);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      color: #E8E6DF;
+    }
+
+    .dispatch-hd {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 18px;
+      border-bottom: 1px solid #24262E;
+      background: #191B20;
+    }
+
+    .dispatch-dots {
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    .dispatch-dots span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #343742
+    }
+
+    .dispatch-dots span:first-child {
+      background: #E04F26
+    }
+
+    .dispatch-title {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: #9B9DA6;
+      letter-spacing: .04em
+    }
+
+    .dispatch-status {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: #5EE39C;
+      background: rgba(94, 227, 156, .1);
+      border: 1px solid rgba(94, 227, 156, .25);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .dispatch-body {
+      padding: 18px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      line-height: 1.75
+    }
+
+    .dispatch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, .025);
+      border: 1px solid rgba(255, 255, 255, .05);
+      margin-bottom: 8px;
+    }
+
+    .dispatch-row:last-child {
+      margin-bottom: 0
+    }
+
+    .dispatch-url {
+      color: #E8E6DF;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap
+    }
+
+    .dispatch-code {
+      font-size: 10.5px;
+      padding: 1px 6px;
+      border-radius: 3px;
+      flex-shrink: 0
+    }
+
+    .dispatch-code.ok {
+      color: #5EE39C;
+      background: rgba(94, 227, 156, .12)
+    }
+
+    .dispatch-code.info {
+      color: #FF8B6B;
+      background: rgba(224, 79, 38, .15)
+    }
+
+    .dispatch-meta {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed #2A2D36;
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: #83868F;
+    }
+
+    /* ── Features Matrix (Architectural 2x2) ── */
+    .section-block {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--line)
+    }
+
+    .section-hd {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .section-kicker {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-hd h2 {
+      font-family: var(--head);
+      font-size: clamp(26px, 3vw, 34px);
+      font-weight: 700;
+      letter-spacing: -.025em;
+      line-height: 1.15;
+    }
+
+    .section-hd p {
+      color: var(--ink-2);
+      font-size: 14.5px;
+      max-width: 420px
+    }
+
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      background: var(--bg-surface);
+      border: 1px solid var(--line);
+      border-radius: var(--rxl);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .matrix-cell {
+      padding: 32px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      transition: background .15s;
+    }
+
+    .matrix-cell:nth-child(2n) {
+      border-right: none
+    }
+
+    .matrix-cell:nth-last-child(-n+2) {
+      border-bottom: none
+    }
+
+    .matrix-cell:hover {
+      background: var(--bg-well)
+    }
+
+    .matrix-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .matrix-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-well);
+      border: 1px solid var(--line);
+    }
+
+    .matrix-icon.accent {
+      background: var(--accent-bg);
+      border-color: var(--accent-bd);
+      color: var(--accent)
+    }
+
+    .matrix-icon.green {
+      background: var(--green-bg);
+      border-color: var(--green-bd);
+      color: var(--green)
+    }
+
+    .matrix-num {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 14px;
+      display: block;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .matrix-cell h3 {
+      font-family: var(--head);
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -.015em;
+    }
+
+    .matrix-cell p {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.65
+    }
+
+    /* ── Privacy Architecture Section ── */
+    .privacy-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .privacy-left h2 {
+      font-family: var(--head);
+      font-size: clamp(26px, 3vw, 34px);
+      font-weight: 700;
+      letter-spacing: -.025em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .privacy-left p {
+      color: var(--ink-2);
+      font-size: 15px;
+      margin-bottom: 24px;
+      line-height: 1.65
+    }
+
+    .privacy-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+    }
+
+    .privacy-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .privacy-list li svg {
+      color: var(--green);
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0
+    }
+
+    .flow-diagram {
+      background: var(--bg-surface);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--rxl);
+      padding: 24px;
+      font-family: var(--mono);
+      font-size: 12px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .flow-box {
+      border: 1px solid var(--line-strong);
+      background: var(--bg-well);
+      border-radius: var(--r);
+      padding: 14px 16px;
+      text-align: center;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .flow-box.accent-box {
+      border-color: var(--accent-bd);
+      background: var(--accent-bg);
+      color: var(--accent);
+    }
+
+    .flow-box.green-box {
+      border-color: var(--green-bd);
+      background: var(--green-bg);
+      color: var(--green);
+    }
+
+    .flow-arrow {
+      text-align: center;
+      color: var(--ink-3);
+      padding: 10px 0;
+      font-size: 11px;
+    }
+
+    /* ── FAQ Section ── */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px
+    }
+
+    .faq-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--line);
+      border-radius: var(--rl);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-item h3 {
+      font-family: var(--head);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .faq-item p {
+      font-size: 13.5px;
+      color: var(--ink-2);
+      line-height: 1.65
+    }
+
+    /* ── Footer ── */
+    footer {
+      padding: 48px 0;
+      background: var(--bg-rail)
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-meta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ink-3)
+    }
+
+    /* ── Responsive ── */
+    @media(max-width:900px) {
+
+      .hero-grid,
+      .privacy-grid {
+        grid-template-columns: 1fr;
+        gap: 36px
+      }
+
+      .matrix-grid,
+      .faq-grid {
+        grid-template-columns: 1fr
+      }
+
+      .matrix-cell {
+        border-right: none
+      }
+
+      .matrix-cell:nth-last-child(-n+2) {
+        border-bottom: 1px solid var(--line)
+      }
+
+      .matrix-cell:last-child {
+        border-bottom: none
+      }
+    }
+
+    @media(max-width:640px) {
+      header {
+        padding: 0 18px
+      }
+
+      .container {
+        padding: 0 18px
+      }
+
+      nav a:not(.btn) {
+        display: none
+      }
+
+      .hero {
+        padding: 48px 0
+      }
+
+      .section-block {
+        padding: 56px 0
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<!-- Navigation Header -->
-<header>
-  <div class="header-inner">
-    <a href="#" class="logo">
-      <svg viewBox="0 0 32 32" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect width="32" height="32" rx="7" fill="#121316"/>
-        <rect x="8" y="9" width="2.75" height="14" rx="1" fill="#F6F5F0"/>
-        <path d="M14.5 22.5L22.5 10.5M22.5 10.5H16.5M22.5 10.5V16.5" stroke="#F6F5F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="22.5" cy="10.5" r="2.25" fill="#E04F26"/>
-      </svg>
-      <span class="logo-text">IndexPilot</span>
-      <span class="logo-tag">v2.0</span>
-    </a>
-    <nav>
-      <a href="#features">Capabilities</a>
-      <a href="#privacy">Architecture</a>
-      <a href="#faq">FAQ</a>
-      <a href="app.html" class="btn secondary nav-cta">Launch App →</a>
-    </nav>
-  </div>
-</header>
-
-<!-- Hero Section -->
-<section class="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div>
-        <div class="hero-eyebrow"><span class="eyebrow-dot"></span> Local-First Search Dispatch</div>
-        <h1>Get your pages indexed on Google &amp; Bing <em>instantly.</em></h1>
-        <p class="hero-lead">Submit bulk URLs directly to the Google Indexing API and Bing IndexNow from your browser. Built for developers and technical SEOs—free, open-source, and completely private.</p>
-
-        <div class="btn-group">
-          <a href="app.html" class="btn primary">
-            Launch Indexer App
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-          <a href="https://github.com/rahul-baberwal/indexpilot" target="_blank" class="btn secondary">
-            View GitHub
-          </a>
-        </div>
-
-        <div class="privacy-strip">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          <div>
-            <div class="privacy-strip-title">Local-First Storage · Zero Remote Database</div>
-            <p>Your API keys, settings, domains, and submission history are stored strictly in your browser's LocalStorage. IndexPilot never stores your data on a server—requests are only sent out when you actively submit to Google or Bing.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Live Dispatch Ledger Preview -->
-      <div class="dispatch-card" aria-label="Live Dispatch Preview">
-        <div class="dispatch-hd">
-          <div class="dispatch-dots"><span></span><span></span><span></span></div>
-          <span class="dispatch-title">dispatch.session — local</span>
-          <span class="dispatch-status">TLS · DIRECT</span>
-        </div>
-        <div class="dispatch-body">
-          <div class="dispatch-row">
-            <span class="dispatch-url">RSA-256 JWT signed via WebCrypto</span>
-            <span class="dispatch-code info">AUTH</span>
-          </div>
-          <div class="dispatch-row">
-            <span class="dispatch-url">https://yourdomain.com/docs/v2-release</span>
-            <span class="dispatch-code ok">G 200</span>
-          </div>
-          <div class="dispatch-row">
-            <span class="dispatch-url">https://yourdomain.com/changelog/june</span>
-            <span class="dispatch-code ok">G 200</span>
-          </div>
-          <div class="dispatch-row">
-            <span class="dispatch-url">https://yourdomain.com/sitemap.xml (48 URLs)</span>
-            <span class="dispatch-code ok">B 202</span>
-          </div>
-          <div class="dispatch-meta">
-            <span>STORAGE: LOCALSTORAGE</span>
-            <span>REMOTE DB: 0 BYTES</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Features Matrix -->
-<section class="section-block" id="features">
-  <div class="container">
-    <div class="section-hd">
-      <div>
-        <div class="section-kicker">01 / Capabilities</div>
-        <h2>Built for fast search indexing.</h2>
-      </div>
-      <p>Everything you need to bypass standard Search Console crawling delays without handing over your keys.</p>
-    </div>
-
-    <div class="matrix-grid">
-      <div class="matrix-cell">
-        <span class="matrix-num">01 — GOOGLE</span>
-        <h3>Google Indexing API</h3>
-        <p>Submit up to 200 URLs daily directly to Google's indexing endpoint. Ideal for job postings, live streams, blogs, and time-sensitive updates.</p>
-      </div>
-      <div class="matrix-cell">
-        <span class="matrix-num">02 — BING &amp; YANDEX</span>
-        <h3>Bing IndexNow Integration</h3>
-        <p>Instantly alert Microsoft Bing, Yandex, and supporting search engines about new, deleted, or modified content via the IndexNow protocol.</p>
-      </div>
-      <div class="matrix-cell">
-        <span class="matrix-num">03 — WORKSPACES</span>
-        <h3>Multi-Profile Support</h3>
-        <p>Organize your domains, service account credentials, and indexing tasks by project, brand, or client. Switch environments directly in the sidebar.</p>
-      </div>
-      <div class="matrix-cell">
-        <span class="matrix-num">04 — XML PARSER</span>
-        <h3>Sitemap Auto-Parser</h3>
-        <p>Enter any sitemap URL, fetch it through our CORS-free proxy, and extract every URL into a selectable batch ready for bulk dispatch.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Privacy Architecture -->
-<section class="section-block" id="privacy">
-  <div class="container">
-    <div class="privacy-grid">
-      <div class="privacy-left">
-        <div class="section-kicker">02 / Security Model</div>
-        <h2>Zero database. Transparent data flow.</h2>
-        <p>IndexPilot stores all profiles, API keys, and history in your browser's LocalStorage. We run zero remote databases—your data only leaves your browser when you trigger an indexing request to Google or Bing, or fetch a sitemap.</p>
-        <ul class="privacy-list">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17l-5-5"/></svg>
-            <span><strong>No Database:</strong> Zero server-side storage or tracking.</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17l-5-5"/></svg>
-            <span><strong>Browser LocalStorage:</strong> Keys, domains, and logs stay on your device.</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17l-5-5"/></svg>
-            <span><strong>Direct &amp; Stateless Requests:</strong> Google calls are signed in-browser; Bing IndexNow &amp; sitemaps use a stateless CORS proxy.</span>
-          </li>
-        </ul>
-      </div>
-
-      <div>
-        <div class="flow-diagram">
-          <div class="flow-box accent-box">
-            YOUR BROWSER<br/>(LocalStorage + WebCrypto)
-          </div>
-          <div class="flow-arrow">↓ Requests signed directly in-browser</div>
-          <div class="flow-box">
-            GOOGLE / BING API<br/>(Official API Endpoints)
-          </div>
-          <div class="flow-arrow">↓ Response returned directly</div>
-          <div class="flow-box green-box">
-            INDEXING COMPLETED ✓
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ Section -->
-<section class="section-block" id="faq" style="border-bottom:none">
-  <div class="container">
-    <div class="section-hd">
-      <div>
-        <div class="section-kicker">03 / Reference</div>
-        <h2>Frequently asked questions.</h2>
-      </div>
-      <p>Everything you need to know about IndexPilot, API quotas, and local-first privacy.</p>
-    </div>
-
-    <div class="faq-grid">
-      <div class="faq-item">
-        <h3>Is IndexPilot safe and private?</h3>
-        <p>IndexPilot has no backend database and never stores your credentials on our servers. All API keys, settings, and history stay in your browser's LocalStorage, and requests are only sent out to Google or Bing when you submit URLs.</p>
-      </div>
-      <div class="faq-item">
-        <h3>How many URLs can I submit daily?</h3>
-        <p>Google Indexing API generally allows up to 200 URL submissions per day per project. Bing IndexNow allows up to 10,000 URLs per day.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Does IndexPilot cost anything?</h3>
-        <p>No, IndexPilot is entirely free and open-source. You can run it locally, deploy it to your own hosting provider, or use our hosted version.</p>
-      </div>
-      <div class="faq-item">
-        <h3>What is the difference between Google Indexing API and IndexNow?</h3>
-        <p>Google Indexing API is a Google-specific API that crawls/indexes pages immediately. IndexNow is an open protocol used by Bing, Yandex, and Seznam to instantly index updated website content.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer>
-  <div class="container">
-    <div class="footer-inner">
+  <!-- Navigation Header -->
+  <header>
+    <div class="header-inner">
       <a href="#" class="logo">
-        <svg viewBox="0 0 32 32" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect width="32" height="32" rx="7" fill="#121316"/>
-          <rect x="8" y="9" width="2.75" height="14" rx="1" fill="#F6F5F0"/>
-          <path d="M14.5 22.5L22.5 10.5M22.5 10.5H16.5M22.5 10.5V16.5" stroke="#F6F5F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="22.5" cy="10.5" r="2.25" fill="#E04F26"/>
+        <svg viewBox="0 0 32 32" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#121316" />
+          <rect x="8" y="9" width="2.75" height="14" rx="1" fill="#F6F5F0" />
+          <path d="M14.5 22.5L22.5 10.5M22.5 10.5H16.5M22.5 10.5V16.5" stroke="#F6F5F0" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="22.5" cy="10.5" r="2.25" fill="#E04F26" />
         </svg>
-        <span class="logo-text" style="font-size:16px">IndexPilot</span>
+        <span class="logo-text">IndexPilot</span>
+        <span class="logo-tag">v2.0</span>
       </a>
-      <div class="footer-meta">Developed by <a href="https://rahulbaberwal.com" target="_blank" rel="noopener noreferrer" style="color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;">Rahul Baberwal</a></div>
-      <div class="footer-meta">&copy; 2026 IndexPilot · Open Source</div>
+      <nav>
+        <a href="#features">Capabilities</a>
+        <a href="#privacy">Architecture</a>
+        <a href="#faq">FAQ</a>
+        <a href="app.html" class="btn secondary nav-cta">Launch App →</a>
+      </nav>
     </div>
-  </div>
-</footer>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-eyebrow"><span class="eyebrow-dot"></span> Local-First Search Dispatch</div>
+          <h1>Get your pages indexed on Google &amp; Bing <em>instantly.</em></h1>
+          <p class="hero-lead">Submit bulk URLs directly to the Google Indexing API and Bing IndexNow from your browser.
+            Built for developers and technical SEOs—free, open-source, and completely private.</p>
+
+          <div class="btn-group">
+            <a href="app.html" class="btn primary">
+              Launch Indexer App
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" style="width:15px;height:15px">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="https://github.com/rahul-baberwal/indexpilot" target="_blank" class="btn secondary">
+              View GitHub
+            </a>
+          </div>
+
+          <div class="privacy-strip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            <div>
+              <div class="privacy-strip-title">Local-First Storage · Zero Remote Database</div>
+              <p>Your API keys, settings, domains, and submission history are stored strictly in your browser's
+                LocalStorage. IndexPilot never stores your data on a server—requests are only sent out when you actively
+                submit to Google or Bing.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Dispatch Ledger Preview -->
+        <div class="dispatch-card" aria-label="Live Dispatch Preview">
+          <div class="dispatch-hd">
+            <div class="dispatch-dots"><span></span><span></span><span></span></div>
+            <span class="dispatch-title">dispatch.session — local</span>
+            <span class="dispatch-status">TLS · DIRECT</span>
+          </div>
+          <div class="dispatch-body">
+            <div class="dispatch-row">
+              <span class="dispatch-url">RSA-256 JWT signed via WebCrypto</span>
+              <span class="dispatch-code info">AUTH</span>
+            </div>
+            <div class="dispatch-row">
+              <span class="dispatch-url">https://yourdomain.com/docs/v2-release</span>
+              <span class="dispatch-url" style="display:inline-flex;align-items:center;gap:8px;">
+                <svg viewBox="0 0 24 24" width="13" height="13" style="flex-shrink:0">
+                  <path fill="#4285F4"
+                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                  <path fill="#34A853"
+                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                  <path fill="#FBBC05"
+                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22c-.87-2.6-2.6-4.53-6.16-4.53z" />
+                  <path fill="#EA4335"
+                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+                </svg>
+                https://yourdomain.com/docs/v2-release
+              </span>
+              <span class="dispatch-code ok">G 200</span>
+            </div>
+            <div class="dispatch-row">
+              <span class="dispatch-url">https://yourdomain.com/changelog/june</span>
+              <span class="dispatch-url" style="display:inline-flex;align-items:center;gap:8px;">
+                <svg viewBox="0 0 24 24" width="13" height="13" style="flex-shrink:0">
+                  <path fill="#4285F4"
+                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                  <path fill="#34A853"
+                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                  <path fill="#FBBC05"
+                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22c-.87-2.6-2.6-4.53-6.16-4.53z" />
+                  <path fill="#EA4335"
+                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+                </svg>
+                https://yourdomain.com/changelog/june
+              </span>
+              <span class="dispatch-code ok">G 200</span>
+            </div>
+            <div class="dispatch-row">
+              <span class="dispatch-url">https://yourdomain.com/sitemap.xml (48 URLs)</span>
+              <span class="dispatch-url" style="display:inline-flex;align-items:center;gap:8px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="#38bdf8" viewBox="0 0 16 16"
+                  style="flex-shrink:0">
+                  <path
+                    d="M8.35 5.046a.615.615 0 0 0-.54.575c-.009.13-.006.14.289.899.67 1.727.833 2.142.86 2.2q.101.215.277.395c.089.092.148.141.247.208.176.117.262.15.944.351.664.197 1.026.327 1.338.482.405.201.688.43.866.7.128.195.242.544.291.896.02.137.02.44 0 .564-.041.27-.124.495-.252.684-.067.1-.044.084.055-.039.278-.346.562-.938.707-1.475a4.42 4.42 0 0 0-2.14-5.028 70 70 0 0 0-.888-.465l-.53-.277-.353-.184c-.16-.082-.266-.138-.345-.18-.368-.192-.523-.27-.568-.283a1 1 0 0 0-.194-.03z" />
+                  <path
+                    d="M9.152 11.493a3 3 0 0 0-.135.083 320 320 0 0 0-1.513.934l-.8.496c-.012.01-.587.367-.876.543a1.9 1.9 0 0 1-.732.257c-.12.017-.349.017-.47 0a1.9 1.9 0 0 1-.884-.358 2.5 2.5 0 0 1-.365-.364 1.9 1.9 0 0 1-.34-.76 1 1 0 0 0-.027-.121c-.005-.006.004.092.022.22.018.132.057.324.098.489a4.1 4.1 0 0 0 2.487 2.796c.359.142.72.23 1.114.275.147.016.566.023.72.011a4.1 4.1 0 0 0 1.956-.661l.235-.149.394-.248.258-.163 1.164-.736c.51-.32.663-.433.9-.665.099-.097.248-.262.255-.283.002-.005.028-.046.059-.091a1.64 1.64 0 0 0 .25-.682c.02-.124.02-.427 0-.565a3 3 0 0 0-.213-.758c-.15-.314-.47-.6-.928-.83a2 2 0 0 0-.273-.12c-.006 0-.433.26-.948.58l-1.113.687z" />
+                  <path
+                    d="m3.004 12.184.03.129c.089.402.245.693.515.963a1.82 1.82 0 0 0 1.312.543c.361 0 .673-.09.994-.287l.472-.29.373-.23V5.334c0-1.537-.003-2.45-.008-2.521a1.82 1.82 0 0 0-.535-1.177c-.097-.096-.18-.16-.427-.33L4.183.24c-.239-.163-.258-.175-.33-.2a.63.63 0 0 0-.842.464c-.009.042-.01.603-.01 3.646l.003 8.035Z" />
+                </svg>
+                https://yourdomain.com/sitemap.xml (48 URLs)
+              </span>
+              <span class="dispatch-code ok">B 202</span>
+            </div>
+            <div class="dispatch-meta">
+              <span>STORAGE: LOCALSTORAGE</span>
+              <span>REMOTE DB: 0 BYTES</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Matrix -->
+  <section class="section-block" id="features">
+    <div class="container">
+      <div class="section-hd">
+        <div>
+          <div class="section-kicker">01 / Capabilities</div>
+          <h2>Built for fast search indexing.</h2>
+        </div>
+        <p>Everything you need to bypass standard Search Console crawling delays without handing over your keys.</p>
+      </div>
+
+      <div class="matrix-grid">
+        <div class="matrix-cell">
+          <span class="matrix-num">01 — GOOGLE</span>
+          <div class="matrix-top">
+            <div class="matrix-icon">
+              <svg viewBox="0 0 24 24" width="20" height="20">
+                <path fill="#4285F4"
+                  d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                <path fill="#34A853"
+                  d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                <path fill="#FBBC05"
+                  d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22c-.87-2.6-2.6-4.53-6.16-4.53z" />
+                <path fill="#EA4335"
+                  d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+              </svg>
+            </div>
+            <span class="matrix-num">01 — GOOGLE</span>
+          </div>
+          <h3>Google Indexing API</h3>
+          <p>Submit up to 200 URLs daily directly to Google's indexing endpoint. Ideal for job postings, live streams,
+            blogs, and time-sensitive updates.</p>
+        </div>
+        <div class="matrix-cell">
+          <span class="matrix-num">02 — BING &amp; YANDEX</span>
+          <div class="matrix-top">
+            <div class="matrix-icon" style="background:rgba(0,120,215,.08);border-color:rgba(0,120,215,.22)">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#0078d7" viewBox="0 0 16 16">
+                <path
+                  d="M8.35 5.046a.615.615 0 0 0-.54.575c-.009.13-.006.14.289.899.67 1.727.833 2.142.86 2.2q.101.215.277.395c.089.092.148.141.247.208.176.117.262.15.944.351.664.197 1.026.327 1.338.482.405.201.688.43.866.7.128.195.242.544.291.896.02.137.02.44 0 .564-.041.27-.124.495-.252.684-.067.1-.044.084.055-.039.278-.346.562-.938.707-1.475a4.42 4.42 0 0 0-2.14-5.028 70 70 0 0 0-.888-.465l-.53-.277-.353-.184c-.16-.082-.266-.138-.345-.18-.368-.192-.523-.27-.568-.283a1 1 0 0 0-.194-.03z" />
+                <path
+                  d="M9.152 11.493a3 3 0 0 0-.135.083 320 320 0 0 0-1.513.934l-.8.496c-.012.01-.587.367-.876.543a1.9 1.9 0 0 1-.732.257c-.12.017-.349.017-.47 0a1.9 1.9 0 0 1-.884-.358 2.5 2.5 0 0 1-.365-.364 1.9 1.9 0 0 1-.34-.76 1 1 0 0 0-.027-.121c-.005-.006.004.092.022.22.018.132.057.324.098.489a4.1 4.1 0 0 0 2.487 2.796c.359.142.72.23 1.114.275.147.016.566.023.72.011a4.1 4.1 0 0 0 1.956-.661l.235-.149.394-.248.258-.163 1.164-.736c.51-.32.663-.433.9-.665.099-.097.248-.262.255-.283.002-.005.028-.046.059-.091a1.64 1.64 0 0 0 .25-.682c.02-.124.02-.427 0-.565a3 3 0 0 0-.213-.758c-.15-.314-.47-.6-.928-.83a2 2 0 0 0-.273-.12c-.006 0-.433.26-.948.58l-1.113.687z" />
+                <path
+                  d="m3.004 12.184.03.129c.089.402.245.693.515.963a1.82 1.82 0 0 0 1.312.543c.361 0 .673-.09.994-.287l.472-.29.373-.23V5.334c0-1.537-.003-2.45-.008-2.521a1.82 1.82 0 0 0-.535-1.177c-.097-.096-.18-.16-.427-.33L4.183.24c-.239-.163-.258-.175-.33-.2a.63.63 0 0 0-.842.464c-.009.042-.01.603-.01 3.646l.003 8.035Z" />
+              </svg>
+            </div>
+            <span class="matrix-num">02 — BING &amp; YANDEX</span>
+          </div>
+          <h3>Bing IndexNow Integration</h3>
+          <p>Instantly alert Microsoft Bing, Yandex, and supporting search engines about new, deleted, or modified
+            content via the IndexNow protocol.</p>
+        </div>
+        <div class="matrix-cell">
+          <span class="matrix-num">03 — WORKSPACES</span>
+          <div class="matrix-top">
+            <div class="matrix-icon accent">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <span class="matrix-num">03 — WORKSPACES</span>
+          </div>
+          <h3>Multi-Profile Support</h3>
+          <p>Organize your domains, service account credentials, and indexing tasks by project, brand, or client. Switch
+            environments directly in the sidebar.</p>
+        </div>
+        <div class="matrix-cell">
+          <span class="matrix-num">04 — XML PARSER</span>
+          <div class="matrix-top">
+            <div class="matrix-icon green">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h6v6H3zM15 3h6v6h-6zM9 15h6v6H9zM6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9" />
+                <path d="M12 12v3" />
+              </svg>
+            </div>
+            <span class="matrix-num">04 — XML PARSER</span>
+          </div>
+          <h3>Sitemap Auto-Parser</h3>
+          <p>Enter any sitemap URL, fetch it through our CORS-free proxy, and extract every URL into a selectable batch
+            ready for bulk dispatch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy Architecture -->
+  <section class="section-block" id="privacy">
+    <div class="container">
+      <div class="privacy-grid">
+        <div class="privacy-left">
+          <div class="section-kicker">02 / Security Model</div>
+          <h2>Zero database. Transparent data flow.</h2>
+          <p>IndexPilot stores all profiles, API keys, and history in your browser's LocalStorage. We run zero remote
+            databases—your data only leaves your browser when you trigger an indexing request to Google or Bing, or
+            fetch a sitemap.</p>
+          <ul class="privacy-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17l-5-5" />
+              </svg>
+              <span><strong>No Database:</strong> Zero server-side storage or tracking.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17l-5-5" />
+              </svg>
+              <span><strong>Browser LocalStorage:</strong> Keys, domains, and logs stay on your device.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17l-5-5" />
+              </svg>
+              <span><strong>Direct &amp; Stateless Requests:</strong> Google calls are signed in-browser; Bing IndexNow
+                &amp; sitemaps use a stateless CORS proxy.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="flow-diagram">
+            <div class="flow-box accent-box">
+              YOUR BROWSER<br />(LocalStorage + WebCrypto)
+              <div style="display:inline-flex;align-items:center;gap:8px;justify-content:center;margin-bottom:2px;">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+                <span>YOUR BROWSER</span>
+              </div><br />(LocalStorage + WebCrypto)
+            </div>
+            <div class="flow-arrow">↓ Requests signed directly in-browser</div>
+            <div class="flow-box">
+              GOOGLE / BING API<br />(Official API Endpoints)
+              <div style="display:inline-flex;align-items:center;gap:10px;justify-content:center;margin-bottom:2px;">
+                <svg viewBox="0 0 24 24" width="15" height="15">
+                  <path fill="#4285F4"
+                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                  <path fill="#34A853"
+                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                  <path fill="#FBBC05"
+                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22c-.87-2.6-2.6-4.53-6.16-4.53z" />
+                  <path fill="#EA4335"
+                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+                </svg>
+                <span>GOOGLE /</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="#0078d7" viewBox="0 0 16 16">
+                  <path
+                    d="M8.35 5.046a.615.615 0 0 0-.54.575c-.009.13-.006.14.289.899.67 1.727.833 2.142.86 2.2q.101.215.277.395c.089.092.148.141.247.208.176.117.262.15.944.351.664.197 1.026.327 1.338.482.405.201.688.43.866.7.128.195.242.544.291.896.02.137.02.44 0 .564-.041.27-.124.495-.252.684-.067.1-.044.084.055-.039.278-.346.562-.938.707-1.475a4.42 4.42 0 0 0-2.14-5.028 70 70 0 0 0-.888-.465l-.53-.277-.353-.184c-.16-.082-.266-.138-.345-.18-.368-.192-.523-.27-.568-.283a1 1 0 0 0-.194-.03z" />
+                  <path
+                    d="M9.152 11.493a3 3 0 0 0-.135.083 320 320 0 0 0-1.513.934l-.8.496c-.012.01-.587.367-.876.543a1.9 1.9 0 0 1-.732.257c-.12.017-.349.017-.47 0a1.9 1.9 0 0 1-.884-.358 2.5 2.5 0 0 1-.365-.364 1.9 1.9 0 0 1-.34-.76 1 1 0 0 0-.027-.121c-.005-.006.004.092.022.22.018.132.057.324.098.489a4.1 4.1 0 0 0 2.487 2.796c.359.142.72.23 1.114.275.147.016.566.023.72.011a4.1 4.1 0 0 0 1.956-.661l.235-.149.394-.248.258-.163 1.164-.736c.51-.32.663-.433.9-.665.099-.097.248-.262.255-.283.002-.005.028-.046.059-.091a1.64 1.64 0 0 0 .25-.682c.02-.124.02-.427 0-.565a3 3 0 0 0-.213-.758c-.15-.314-.47-.6-.928-.83a2 2 0 0 0-.273-.12c-.006 0-.433.26-.948.58l-1.113.687z" />
+                  <path
+                    d="m3.004 12.184.03.129c.089.402.245.693.515.963a1.82 1.82 0 0 0 1.312.543c.361 0 .673-.09.994-.287l.472-.29.373-.23V5.334c0-1.537-.003-2.45-.008-2.521a1.82 1.82 0 0 0-.535-1.177c-.097-.096-.18-.16-.427-.33L4.183.24c-.239-.163-.258-.175-.33-.2a.63.63 0 0 0-.842.464c-.009.042-.01.603-.01 3.646l.003 8.035Z" />
+                </svg>
+                <span>BING API</span>
+              </div><br />(Official API Endpoints)
+            </div>
+            <div class="flow-arrow">↓ Response returned directly</div>
+            <div class="flow-box green-box">
+              INDEXING COMPLETED ✓
+              <div style="display:inline-flex;align-items:center;gap:8px;justify-content:center;">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17l-5-5" />
+                </svg>
+                <span>INDEXING COMPLETED</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section-block" id="faq" style="border-bottom:none">
+    <div class="container">
+      <div class="section-hd">
+        <div>
+          <div class="section-kicker">03 / Reference</div>
+          <h2>Frequently asked questions.</h2>
+        </div>
+        <p>Everything you need to know about IndexPilot, API quotas, and local-first privacy.</p>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Is IndexPilot safe and private?</h3>
+          <p>IndexPilot has no backend database and never stores your credentials on our servers. All API keys,
+            settings, and history stay in your browser's LocalStorage, and requests are only sent out to Google or Bing
+            when you submit URLs.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How many URLs can I submit daily?</h3>
+          <p>Google Indexing API generally allows up to 200 URL submissions per day per project. Bing IndexNow allows up
+            to 10,000 URLs per day.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does IndexPilot cost anything?</h3>
+          <p>No, IndexPilot is entirely free and open-source. You can run it locally, deploy it to your own hosting
+            provider, or use our hosted version.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is the difference between Google Indexing API and IndexNow?</h3>
+          <p>Google Indexing API is a Google-specific API that crawls/indexes pages immediately. IndexNow is an open
+            protocol used by Bing, Yandex, and Seznam to instantly index updated website content.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#" class="logo">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <rect width="32" height="32" rx="7" fill="#121316" />
+            <rect x="8" y="9" width="2.75" height="14" rx="1" fill="#F6F5F0" />
+            <path d="M14.5 22.5L22.5 10.5M22.5 10.5H16.5M22.5 10.5V16.5" stroke="#F6F5F0" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="22.5" cy="10.5" r="2.25" fill="#E04F26" />
+          </svg>
+          <span class="logo-text" style="font-size:16px">IndexPilot</span>
+        </a>
+        <div class="footer-meta">Developed by <a href="https://rahulbaberwal.com" target="_blank"
+            rel="noopener noreferrer"
+            style="color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;">Rahul
+            Baberwal</a></div>
+        <div class="footer-meta">&copy; 2026 IndexPilot · Open Source</div>
+      </div>
+    </div>
+  </footer>
 
 </body>
+
 </html>
