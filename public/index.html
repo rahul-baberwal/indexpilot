@@ -1,11 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
 <html lang="en" class="scroll-smooth">
-
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>IndexPilot — Instant Google &amp; Bing Indexing Tool</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IndexPilot — Instant Google Indexing API &amp; Bing IndexNow Tool</title>
   <meta name="description"
@@ -28,7 +24,23 @@
   <meta property="og:title" content="IndexPilot — Instant Google &amp; Bing Indexing Tool" />
   <meta property="og:description"
     content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow. 100% private, client-side, local-first search indexing tool." />
+  <!-- Favicons & App Manifest -->
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="IndexPilot" />
+  <link rel="manifest" href="/site.webmanifest" />
 
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="IndexPilot" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://indexpilot.rahulbaberwal.com/" />
+  <meta property="og:title" content="IndexPilot — Instant Google Indexing API &amp; Bing IndexNow Tool" />
+  <meta property="og:description"
+    content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow from your browser. Local-first storage with zero backend database." />
+  <meta property="og:image" content="https://indexpilot.rahulbaberwal.com/logo.png" />
+  <meta property="og:image:alt" content="IndexPilot — Local-First Search Indexing Dispatch" />
   <!-- Open Graph -->
   <meta property="og:site_name" content="IndexPilot" />
   <meta property="og:locale" content="en_US" />
@@ -50,8 +62,17 @@
     content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow from your browser. Local-first storage with zero backend database." />
   <meta name="twitter:image" content="https://indexpilot.rahulbaberwal.com/logo.png" />
   <meta name="twitter:image:alt" content="IndexPilot Logo" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IndexPilot — Instant Google Indexing API &amp; Bing IndexNow Tool" />
+  <meta name="twitter:description"
+    content="Submit bulk URLs directly to Google Indexing API and Bing IndexNow from your browser. Local-first storage with zero backend database." />
+  <meta name="twitter:image" content="https://indexpilot.rahulbaberwal.com/logo.png" />
+  <meta name="twitter:image:alt" content="IndexPilot Logo" />
 
   <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+<!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,6 +100,7 @@
 </script>
 
   <script type="application/ld+json">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -135,7 +157,7 @@
       padding: 0
     }
 
-    :root {
+    < !-- Fonts --><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" /> :root {
       --bg-canvas: #F6F5F0;
       --bg-surface: #FFFFFF;
       --bg-rail: #EFECE4;
@@ -812,15 +834,70 @@
             serif: ['"Instrument Serif"', 'Georgia', 'serif'],
             mono: ['"JetBrains Mono"', 'monospace'],
           }
+            <!-- Tailwind CSS CDN -->
+            < script src="https://cdn.tailwindcss.com" ></script>
+  <script>
+          tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#F6F5F0',
+              surface: '#FFFFFF',
+                rail: '#EFECE4',
+                  well: '#F1EFE8',
+                    terminal: '#141518',
+                      ink: '#121316',
+                        ink2: '#4E5159',
+                          ink3: '#83868F',
+                            line: '#E2DFD7',
+                              lineStrong: '#CCC8BC',
+                                accent: '#E04F26',
+                                  accentHover: '#C8401A',
+                                    botanical: '#157F4B',
+        },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              display: ['"Bricolage Grotesque"', 'sans-serif'],
+                serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+                  mono: ['"JetBrains Mono"', 'monospace'],
+        }
         }
       }
-    }
+  </script>
+  }
   </script>
 </head>
 
-<body>
+<body class="bg-canvas text-ink font-sans antialiased selection:bg-accent/15 selection:text-accent">
 
-  <body class="bg-canvas text-ink font-sans antialiased selection:bg-accent/15 selection:text-accent">
+  <body>
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 h-[68px] border-b border-line bg-canvas/90 backdrop-blur-md">
+      <div class="max-w-[1160px] mx-auto h-full px-5 sm:px-8 flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2.5 text-ink no-underline group" aria-label="IndexPilot Home">
+          <img src="/logo.png" alt="IndexPilot Logo" width="32" height="32"
+            class="w-8 h-8 rounded-[7px] object-cover border border-lineStrong shadow-sm" />
+          <span class="font-display text-[19px] font-bold tracking-tight">IndexPilot</span>
+          <span
+            class="font-mono text-[10px] text-ink3 border border-lineStrong rounded px-1.5 py-0.5 leading-none">v2.0</span>
+        </a>
+
+        <body class="bg-canvas text-ink font-sans antialiased selection:bg-accent/15 selection:text-accent">
+          <nav class="flex items-center gap-6" aria-label="Primary Navigation">
+            <a href="#features"
+              class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">Capabilities</a>
+            <a href="#privacy"
+              class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">Architecture</a>
+            <a href="#faq"
+              class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">FAQ</a>
+            <a href="app.html"
+              class="inline-flex items-center gap-1.5 bg-surface hover:bg-well text-ink border border-lineStrong hover:border-ink3 font-semibold text-[12.5px] px-3.5 py-1.5 rounded-md shadow-sm transition-all">
+              Launch App
+              <span aria-hidden="true">→</span>
+            </a>
+          </nav>
+      </div>
+    </header>
 
     <!-- Navigation Header -->
     <header>
@@ -850,22 +927,39 @@
                 <a href="#privacy">Architecture</a>
                 <a href="#faq">FAQ</a>
                 <a href="app.html" class="btn secondary nav-cta">Launch App →</a>
+                <main>
+                  <!-- Hero Section (Asymmetric 12-column editorial split) -->
+                  <section class="border-b border-line py-14 sm:py-20">
+                    <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
+                      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                        <!-- Left Copy -->
+                        <div class="lg:col-span-7">
+                          <div
+                            class="inline-flex items-center gap-2 font-mono text-[11px] font-medium tracking-[0.08em] uppercase text-accent mb-5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                            Local-First Search Dispatch
+                          </div>
 
-                <nav class="flex items-center gap-6" aria-label="Primary Navigation">
-                  <a href="#features"
-                    class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">Capabilities</a>
-                  <a href="#privacy"
-                    class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">Architecture</a>
-                  <a href="#faq"
-                    class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">FAQ</a>
-                  <a href="app.html"
-                    class="inline-flex items-center gap-1.5 bg-surface hover:bg-well text-ink border border-lineStrong hover:border-ink3 font-semibold text-[12.5px] px-3.5 py-1.5 rounded-md shadow-sm transition-all">
-                    Launch App
-                    <span aria-hidden="true">→</span>
-                  </a>
-                </nav>
-            </div>
+                          <nav class="flex items-center gap-6" aria-label="Primary Navigation">
+                            <a href="#features"
+                              class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">Capabilities</a>
+                            <a href="#privacy"
+                              class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">Architecture</a>
+                            <a href="#faq"
+                              class="hidden sm:inline-block text-[13.5px] font-medium text-ink2 hover:text-ink transition-colors">FAQ</a>
+                            <a href="app.html"
+                              class="inline-flex items-center gap-1.5 bg-surface hover:bg-well text-ink border border-lineStrong hover:border-ink3 font-semibold text-[12.5px] px-3.5 py-1.5 rounded-md shadow-sm transition-all">
+                              Launch App
+                              <span aria-hidden="true">→</span>
+                            </a>
+                          </nav>
+                        </div>
           </header>
+          <h1
+            class="font-display font-extrabold text-[38px] sm:text-[52px] leading-[1.06] tracking-[-0.035em] text-ink mb-5">
+            Get your pages indexed on Google &amp; Bing <em
+              class="font-serif italic font-normal text-accent tracking-[-0.01em]">instantly.</em>
+          </h1>
 
           <!-- Hero Section -->
           <section class="hero">
@@ -888,6 +982,10 @@
                               <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
                               Local-First Search Dispatch
                             </div>
+                            <p class="text-[16.5px] text-ink2 max-w-[530px] leading-relaxed mb-8">
+                              Submit bulk URLs directly to the Google Indexing API and Bing IndexNow from your browser.
+                              Built for developers and technical SEOs—free, open-source, and zero-database.
+                            </p>
 
                             <div class="btn-group">
                               <a href="app.html" class="btn primary">
@@ -908,6 +1006,22 @@
                               Get your pages indexed on Google &amp; Bing <em
                                 class="font-serif italic font-normal text-accent tracking-[-0.01em]">instantly.</em>
                             </h1>
+                            <div class="flex flex-wrap items-center gap-3 mb-7">
+                              <a href="app.html"
+                                class="inline-flex items-center gap-2 bg-accent hover:bg-accentHover text-white font-semibold text-[14px] px-5 py-3 rounded-md shadow-[0_2px_12px_rgba(224,79,38,0.24)] hover:shadow-[0_6px_20px_rgba(224,79,38,0.32)] hover:-translate-y-0.5 transition-all">
+                                Launch Indexer App
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                  stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                                  <line x1="5" y1="12" x2="19" y2="12" />
+                                  <polyline points="12 5 19 12 12 19" />
+                                </svg>
+                              </a>
+                              <a href="https://github.com/rahul-baberwal/indexpilot" target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 bg-surface hover:bg-well text-ink border border-lineStrong hover:border-ink3 font-semibold text-[14px] px-5 py-3 rounded-md shadow-sm transition-all">
+                                View GitHub
+                              </a>
+                            </div>
 
                             <div class="privacy-strip">
                               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -923,24 +1037,6 @@
                                   Submit bulk URLs directly to the Google Indexing API and Bing IndexNow from your
                                   browser. Built for developers and technical SEOs—free, open-source, and zero-database.
                                 </p>
-
-                                <div class="flex flex-wrap items-center gap-3 mb-7">
-                                  <a href="app.html"
-                                    class="inline-flex items-center gap-2 bg-accent hover:bg-accentHover text-white font-semibold text-[14px] px-5 py-3 rounded-md shadow-[0_2px_12px_rgba(224,79,38,0.24)] hover:shadow-[0_6px_20px_rgba(224,79,38,0.32)] hover:-translate-y-0.5 transition-all">
-                                    Launch Indexer App
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                                      stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
-                                      <line x1="5" y1="12" x2="19" y2="12" />
-                                      <polyline points="12 5 19 12 12 19" />
-                                    </svg>
-                                  </a>
-                                  <a href="https://github.com/rahul-baberwal/indexpilot" target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="inline-flex items-center gap-2 bg-surface hover:bg-well text-ink border border-lineStrong hover:border-ink3 font-semibold text-[14px] px-5 py-3 rounded-md shadow-sm transition-all">
-                                    View GitHub
-                                  </a>
-                                </div>
-
                                 <!-- Transparent Data & Privacy Strip -->
                                 <div
                                   class="flex items-start gap-3 p-4 bg-surface border border-line border-l-[3px] border-l-botanical rounded-md max-w-[530px]">
@@ -960,231 +1056,300 @@
                                   </div>
                                 </div>
                               </div>
-                            </div>
 
-                            <!-- Live Dispatch Ledger Preview -->
-                            <div class="dispatch-card" aria-label="Live Dispatch Preview">
-                              <div class="dispatch-hd">
-                                <div class="dispatch-dots"><span></span><span></span><span></span></div>
-                                <span class="dispatch-title">dispatch.session — local</span>
-                                <span class="dispatch-status">TLS · DIRECT</span>
+                              <div class="flex flex-wrap items-center gap-3 mb-7">
+                                <a href="app.html"
+                                  class="inline-flex items-center gap-2 bg-accent hover:bg-accentHover text-white font-semibold text-[14px] px-5 py-3 rounded-md shadow-[0_2px_12px_rgba(224,79,38,0.24)] hover:shadow-[0_6px_20px_rgba(224,79,38,0.32)] hover:-translate-y-0.5 transition-all">
+                                  Launch Indexer App
+                                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                    stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12" />
+                                    <polyline points="12 5 19 12 12 19" />
+                                  </svg>
+                                </a>
+                                <a href="https://github.com/rahul-baberwal/indexpilot" target="_blank"
+                                  rel="noopener noreferrer"
+                                  class="inline-flex items-center gap-2 bg-surface hover:bg-well text-ink border border-lineStrong hover:border-ink3 font-semibold text-[14px] px-5 py-3 rounded-md shadow-sm transition-all">
+                                  View GitHub
+                                </a>
                               </div>
-                              <div class="dispatch-body">
-                                <div class="dispatch-row">
-                                  <span class="dispatch-url">RSA-256 JWT signed via WebCrypto</span>
-                                  <span class="dispatch-code info">AUTH</span>
-                                  <!-- Right: Live Dispatch Ledger -->
-                                  <div class="lg:col-span-5">
-                                    <div
-                                      class="bg-terminal border border-[#262830] rounded-[14px] shadow-[0_20px_48px_rgba(18,19,22,0.14)] overflow-hidden text-[#E8E6DF]"
-                                      aria-label="Live Dispatch Preview">
-                                      <div
-                                        class="flex items-center justify-between px-4 py-3 border-b border-[#24262E] bg-[#191B20]">
-                                        <div class="flex items-center gap-1.5">
-                                          <span class="w-2 h-2 rounded-full bg-accent"></span>
-                                          <span class="w-2 h-2 rounded-full bg-[#343742]"></span>
-                                          <span class="w-2 h-2 rounded-full bg-[#343742]"></span>
-                                        </div>
-                                        <span
-                                          class="font-mono text-[11px] text-[#9B9DA6] tracking-wide">dispatch.session —
-                                          local</span>
-                                        <span
-                                          class="font-mono text-[10px] text-[#5EE39C] bg-[#5EE39C]/10 border border-[#5EE39C]/25 px-2 py-0.5 rounded">TLS
-                                          · DIRECT</span>
-                                      </div>
+                              <!-- Right: Live Dispatch Ledger -->
+                              <div class="lg:col-span-5">
+                                <div
+                                  class="bg-terminal border border-[#262830] rounded-[14px] shadow-[0_20px_48px_rgba(18,19,22,0.14)] overflow-hidden text-[#E8E6DF]"
+                                  aria-label="Live Dispatch Preview">
+                                  <div
+                                    class="flex items-center justify-between px-4 py-3 border-b border-[#24262E] bg-[#191B20]">
+                                    <div class="flex items-center gap-1.5">
+                                      <span class="w-2 h-2 rounded-full bg-accent"></span>
+                                      <span class="w-2 h-2 rounded-full bg-[#343742]"></span>
+                                      <span class="w-2 h-2 rounded-full bg-[#343742]"></span>
+                                    </div>
+                                    <span class="font-mono text-[11px] text-[#9B9DA6] tracking-wide">dispatch.session —
+                                      local</span>
+                                    <span
+                                      class="font-mono text-[10px] text-[#5EE39C] bg-[#5EE39C]/10 border border-[#5EE39C]/25 px-2 py-0.5 rounded">TLS
+                                      · DIRECT</span>
+                                  </div>
 
-                                      <div class="p-4 sm:p-5 font-mono text-[11.5px] leading-relaxed space-y-2">
-                                        <div
-                                          class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
-                                          <span class="truncate text-[#E8E6DF]">RSA-256 JWT signed via WebCrypto</span>
-                                          <span
-                                            class="text-[10.5px] text-[#FF8B6B] bg-accent/15 px-1.5 py-0.5 rounded shrink-0">AUTH</span>
-                                        </div>
-                                        <div
-                                          class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
-                                          <span
-                                            class="truncate text-[#E8E6DF]">https://yourdomain.com/docs/v2-release</span>
-                                          <span
-                                            class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">G
-                                            200</span>
-                                        </div>
-                                        <div
-                                          class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
-                                          <span
-                                            class="truncate text-[#E8E6DF]">https://yourdomain.com/changelog/june</span>
-                                          <span
-                                            class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">G
-                                            200</span>
-                                        </div>
-                                        <div
-                                          class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
-                                          <span class="truncate text-[#E8E6DF]">https://yourdomain.com/sitemap.xml (48
-                                            URLs)</span>
-                                          <span
-                                            class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">B
-                                            202</span>
-                                        </div>
-
-                                        <div
-                                          class="pt-3 mt-3 border-t border-dashed border-[#2A2D36] flex items-center justify-between text-[10.5px] text-ink3">
-                                          <span>STORAGE: LOCALSTORAGE</span>
-                                          <span>REMOTE DB: 0 BYTES</span>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div class="dispatch-row">
-                                      <span class="dispatch-url">https://yourdomain.com/docs/v2-release</span>
-                                      <span class="dispatch-code ok">G 200</span>
-                                    </div>
-                                    <div class="dispatch-row">
-                                      <span class="dispatch-url">https://yourdomain.com/changelog/june</span>
-                                      <span class="dispatch-code ok">G 200</span>
-                                    </div>
-                                    <div class="dispatch-row">
-                                      <span class="dispatch-url">https://yourdomain.com/sitemap.xml (48 URLs)</span>
-                                      <span class="dispatch-code ok">B 202</span>
-                                    </div>
-                                    <div class="dispatch-meta">
-                                      <span>STORAGE: LOCALSTORAGE</span>
-                                      <span>REMOTE DB: 0 BYTES</span>
+                                  <!-- Transparent Data & Privacy Strip -->
+                                  <div
+                                    class="flex items-start gap-3 p-4 bg-surface border border-line border-l-[3px] border-l-botanical rounded-md max-w-[530px]">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                      stroke-linecap="round" stroke-linejoin="round"
+                                      class="w-[18px] h-[18px] text-botanical shrink-0 mt-0.5" aria-hidden="true">
+                                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    </svg>
+                                    <div>
+                                      <div class="font-display text-[13.5px] font-bold text-ink mb-0.5">Local-First
+                                        Storage · Zero Remote Database</div>
+                                      <p class="text-[12.5px] text-ink2 leading-relaxed m-0">
+                                        Your API keys, settings, domains, and submission history are stored strictly in
+                                        your browser's LocalStorage. IndexPilot never stores your data on a
+                                        server—requests are only sent out when you actively submit to Google or Bing.
+                                      </p>
                                     </div>
                                   </div>
                                 </div>
                               </div>
-                            </div>
+                              <div class="p-4 sm:p-5 font-mono text-[11.5px] leading-relaxed space-y-2">
+                                <div
+                                  class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
+                                  <span class="truncate text-[#E8E6DF]">RSA-256 JWT signed via WebCrypto</span>
+                                  <span
+                                    class="text-[10.5px] text-[#FF8B6B] bg-accent/15 px-1.5 py-0.5 rounded shrink-0">AUTH</span>
+                                </div>
+                                <div
+                                  class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
+                                  <span class="truncate text-[#E8E6DF]">https://yourdomain.com/docs/v2-release</span>
+                                  <span
+                                    class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">G
+                                    200</span>
+                                </div>
+                                <div
+                                  class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
+                                  <span class="truncate text-[#E8E6DF]">https://yourdomain.com/changelog/june</span>
+                                  <span
+                                    class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">G
+                                    200</span>
+                                </div>
+                                <div
+                                  class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
+                                  <span class="truncate text-[#E8E6DF]">https://yourdomain.com/sitemap.xml (48
+                                    URLs)</span>
+                                  <span
+                                    class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">B
+                                    202</span>
+                                </div>
+
+                                <!-- Live Dispatch Ledger Preview -->
+                                <div class="dispatch-card" aria-label="Live Dispatch Preview">
+                                  <div class="dispatch-hd">
+                                    <div class="dispatch-dots"><span></span><span></span><span></span></div>
+                                    <span class="dispatch-title">dispatch.session — local</span>
+                                    <span class="dispatch-status">TLS · DIRECT</span>
+                                  </div>
+                                  <div class="dispatch-body">
+                                    <div class="dispatch-row">
+                                      <span class="dispatch-url">RSA-256 JWT signed via WebCrypto</span>
+                                      <span class="dispatch-code info">AUTH</span>
+                                      <!-- Right: Live Dispatch Ledger -->
+                                      <div class="lg:col-span-5">
+                                        <div
+                                          class="bg-terminal border border-[#262830] rounded-[14px] shadow-[0_20px_48px_rgba(18,19,22,0.14)] overflow-hidden text-[#E8E6DF]"
+                                          aria-label="Live Dispatch Preview">
+                                          <div
+                                            class="flex items-center justify-between px-4 py-3 border-b border-[#24262E] bg-[#191B20]">
+                                            <div class="flex items-center gap-1.5">
+                                              <span class="w-2 h-2 rounded-full bg-accent"></span>
+                                              <span class="w-2 h-2 rounded-full bg-[#343742]"></span>
+                                              <span class="w-2 h-2 rounded-full bg-[#343742]"></span>
+                                            </div>
+                                            <span
+                                              class="font-mono text-[11px] text-[#9B9DA6] tracking-wide">dispatch.session
+                                              —
+                                              local</span>
+                                            <span
+                                              class="font-mono text-[10px] text-[#5EE39C] bg-[#5EE39C]/10 border border-[#5EE39C]/25 px-2 py-0.5 rounded">TLS
+                                              · DIRECT</span>
+                                          </div>
+                                          <div
+                                            class="pt-3 mt-3 border-t border-dashed border-[#2A2D36] flex items-center justify-between text-[10.5px] text-ink3">
+                                            <span>STORAGE: LOCALSTORAGE</span>
+                                            <span>REMOTE DB: 0 BYTES</span>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
                     </section>
-          </section>
 
-          <!-- Features Matrix -->
-          <section class="section-block" id="features">
-            <div class="container">
-              <div class="section-hd">
-                <div>
-                  <div class="section-kicker">01 / Capabilities</div>
-                  <h2>Built for fast search indexing.</h2>
-                  <!-- Capabilities Matrix -->
-                  <section class="border-b border-line py-16 sm:py-20" id="features">
-                    <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
-                      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-                        <div>
-                          <div class="font-mono text-[11px] font-medium tracking-[0.08em] uppercase text-accent mb-2">01
-                            / Capabilities</div>
-                          <h2
-                            class="font-display text-[28px] sm:text-[34px] font-bold tracking-[-0.025em] leading-tight">
-                            Built for fast search indexing.</h2>
-                        </div>
-                        <p class="text-[14.5px] text-ink2 max-w-[420px]">Everything you need to bypass standard Search
-                          Console crawling delays without handing over your keys to a third-party database.</p>
+                    <div class="p-4 sm:p-5 font-mono text-[11.5px] leading-relaxed space-y-2">
+                      <div
+                        class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
+                        <span class="truncate text-[#E8E6DF]">RSA-256 JWT signed via WebCrypto</span>
+                        <span
+                          class="text-[10.5px] text-[#FF8B6B] bg-accent/15 px-1.5 py-0.5 rounded shrink-0">AUTH</span>
                       </div>
-                      <p>Everything you need to bypass standard Search Console crawling delays without handing over your
-                        keys.</p>
-                    </div>
-
-                    <div class="matrix-grid">
-                      <div class="matrix-cell">
-                        <span class="matrix-num">01 — GOOGLE</span>
-                        <h3>Google Indexing API</h3>
-                        <p>Submit up to 200 URLs daily directly to Google's indexing endpoint. Ideal for job postings,
-                          live streams, blogs, and time-sensitive updates.</p>
-                        <div
-                          class="grid grid-cols-1 md:grid-cols-2 bg-surface border border-line rounded-[14px] overflow-hidden shadow-sm">
-                          <article
-                            class="p-7 sm:p-8 border-b border-line md:border-r hover:bg-well/70 transition-colors">
-                            <span class="font-mono text-[11px] font-medium text-accent block mb-3">01 — GOOGLE</span>
-                            <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Google Indexing API</h3>
-                            <p class="text-[14px] text-ink2 leading-relaxed">Submit up to 200 URLs daily directly to
-                              Google's indexing endpoint. Ideal for job postings, live streams, blogs, and
-                              time-sensitive updates.</p>
-                          </article>
-
-                          <article class="p-7 sm:p-8 border-b border-line hover:bg-well/70 transition-colors">
-                            <span class="font-mono text-[11px] font-medium text-accent block mb-3">02 — BING &amp;
-                              YANDEX</span>
-                            <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Bing IndexNow Integration
-                            </h3>
-                            <p class="text-[14px] text-ink2 leading-relaxed">Instantly alert Microsoft Bing, Yandex, and
-                              supporting search engines about new, deleted, or modified content via the IndexNow
-                              protocol.</p>
-                          </article>
-
-                          <article
-                            class="p-7 sm:p-8 border-b md:border-b-0 border-line md:border-r hover:bg-well/70 transition-colors">
-                            <span class="font-mono text-[11px] font-medium text-accent block mb-3">03 —
-                              WORKSPACES</span>
-                            <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Multi-Profile Support
-                            </h3>
-                            <p class="text-[14px] text-ink2 leading-relaxed">Organize your domains, service account
-                              credentials, and indexing tasks by project, brand, or client. Switch environments directly
-                              in the sidebar.</p>
-                          </article>
-
-                          <article class="p-7 sm:p-8 hover:bg-well/70 transition-colors">
-                            <span class="font-mono text-[11px] font-medium text-accent block mb-3">04 — XML
-                              PARSER</span>
-                            <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Sitemap Auto-Parser</h3>
-                            <p class="text-[14px] text-ink2 leading-relaxed">Enter any sitemap URL, fetch it through our
-                              stateless CORS proxy, and extract every URL into a selectable batch ready for bulk
-                              dispatch.</p>
-                          </article>
-                        </div>
-                        <div class="matrix-cell">
-                          <span class="matrix-num">02 — BING &amp; YANDEX</span>
-                          <h3>Bing IndexNow Integration</h3>
-                          <p>Instantly alert Microsoft Bing, Yandex, and supporting search engines about new, deleted,
-                            or modified content via the IndexNow protocol.</p>
-                        </div>
-                        <div class="matrix-cell">
-                          <span class="matrix-num">03 — WORKSPACES</span>
-                          <h3>Multi-Profile Support</h3>
-                          <p>Organize your domains, service account credentials, and indexing tasks by project, brand,
-                            or client. Switch environments directly in the sidebar.</p>
-                        </div>
-                        <div class="matrix-cell">
-                          <span class="matrix-num">04 — XML PARSER</span>
-                          <h3>Sitemap Auto-Parser</h3>
-                          <p>Enter any sitemap URL, fetch it through our CORS-free proxy, and extract every URL into a
-                            selectable batch ready for bulk dispatch.</p>
-                        </div>
+                      <div
+                        class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
+                        <span class="truncate text-[#E8E6DF]">https://yourdomain.com/docs/v2-release</span>
+                        <span class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">G
+                          200</span>
                       </div>
-                    </div>
-                  </section>
-          </section>
+                      <div
+                        class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
+                        <span class="truncate text-[#E8E6DF]">https://yourdomain.com/changelog/june</span>
+                        <span class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">G
+                          200</span>
+                      </div>
+                      <div
+                        class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-white/[0.03] border border-white/[0.06]">
+                        <span class="truncate text-[#E8E6DF]">https://yourdomain.com/sitemap.xml (48
+                          URLs)</span>
+                        <span class="text-[10.5px] text-[#5EE39C] bg-[#5EE39C]/10 px-1.5 py-0.5 rounded shrink-0">B
+                          202</span>
+                      </div>
+                      <!-- Capabilities Matrix -->
+                      <section class="border-b border-line py-16 sm:py-20" id="features">
+                        <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
+                          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                            <div>
+                              <div
+                                class="font-mono text-[11px] font-medium tracking-[0.08em] uppercase text-accent mb-2">
+                                01 / Capabilities</div>
+                              <h2
+                                class="font-display text-[28px] sm:text-[34px] font-bold tracking-[-0.025em] leading-tight">
+                                Built for fast search indexing.</h2>
+                            </div>
+                            <p class="text-[14.5px] text-ink2 max-w-[420px]">Everything you need to bypass standard
+                              Search Console crawling delays without handing over your keys to a third-party database.
+                            </p>
+                          </div>
 
-          <!-- Privacy Architecture -->
-          <section class="section-block" id="privacy">
-            <div class="container">
-              <div class="privacy-grid">
-                <div class="privacy-left">
-                  <div class="section-kicker">02 / Security Model</div>
-                  <h2>Zero database. Transparent data flow.</h2>
-                  <p>IndexPilot stores all profiles, API keys, and history in your browser's LocalStorage. We run zero
-                    remote databases—your data only leaves your browser when you trigger an indexing request to Google
-                    or Bing, or fetch a sitemap.</p>
-                  <ul class="privacy-list">
-                    <li>
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="20 6 9 17l-5-5" />
-                      </svg>
-                      <span><strong>No Database:</strong> Zero server-side storage or tracking.</span>
-                    </li>
-                    <li>
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="20 6 9 17l-5-5" />
-                      </svg>
-                      <span><strong>Browser LocalStorage:</strong> Keys, domains, and logs stay on your device.</span>
-                    </li>
-                    <li>
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="20 6 9 17l-5-5" />
-                      </svg>
-                      <span><strong>Direct &amp; Stateless Requests:</strong> Google calls are signed in-browser; Bing
-                        IndexNow &amp; sitemaps use a stateless CORS proxy.</span>
-                    </li>
-                  </ul>
+                          <div
+                            class="pt-3 mt-3 border-t border-dashed border-[#2A2D36] flex items-center justify-between text-[10.5px] text-ink3">
+                            <span>STORAGE: LOCALSTORAGE</span>
+                            <span>REMOTE DB: 0 BYTES</span>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="dispatch-row">
+                      <span class="dispatch-url">https://yourdomain.com/docs/v2-release</span>
+                      <span class="dispatch-code ok">G 200</span>
+                    </div>
+                    <div class="dispatch-row">
+                      <span class="dispatch-url">https://yourdomain.com/changelog/june</span>
+                      <span class="dispatch-code ok">G 200</span>
+                    </div>
+                    <div class="dispatch-row">
+                      <span class="dispatch-url">https://yourdomain.com/sitemap.xml (48 URLs)</span>
+                      <span class="dispatch-code ok">B 202</span>
+                    </div>
+                    <div class="dispatch-meta">
+                      <span>STORAGE: LOCALSTORAGE</span>
+                      <span>REMOTE DB: 0 BYTES</span>
+                    </div>
                 </div>
+              </div>
+            </div>
+      </div>
+      </section>
+      </section>
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 bg-surface border border-line rounded-[14px] overflow-hidden shadow-sm">
+        <article class="p-7 sm:p-8 border-b border-line md:border-r hover:bg-well/70 transition-colors">
+          <span class="font-mono text-[11px] font-medium text-accent block mb-3">01 — GOOGLE</span>
+          <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Google Indexing API</h3>
+          <p class="text-[14px] text-ink2 leading-relaxed">Submit up to 200 URLs daily directly to Google's indexing
+            endpoint. Ideal for job postings, live streams, blogs, and time-sensitive updates.</p>
+        </article>
+
+        <!-- Features Matrix -->
+        <section class="section-block" id="features">
+          <div class="container">
+            <div class="section-hd">
+              <div>
+                <div class="section-kicker">01 / Capabilities</div>
+                <h2>Built for fast search indexing.</h2>
+                <!-- Capabilities Matrix -->
+                <section class="border-b border-line py-16 sm:py-20" id="features">
+                  <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                      <div>
+                        <div class="font-mono text-[11px] font-medium tracking-[0.08em] uppercase text-accent mb-2">01
+                          / Capabilities</div>
+                        <h2 class="font-display text-[28px] sm:text-[34px] font-bold tracking-[-0.025em] leading-tight">
+                          Built for fast search indexing.</h2>
+                      </div>
+                      <p class="text-[14.5px] text-ink2 max-w-[420px]">Everything you need to bypass standard Search
+                        Console crawling delays without handing over your keys to a third-party database.</p>
+                    </div>
+                    <p>Everything you need to bypass standard Search Console crawling delays without handing over your
+                      keys.</p>
+                  </div>
+                  <article class="p-7 sm:p-8 border-b border-line hover:bg-well/70 transition-colors">
+                    <span class="font-mono text-[11px] font-medium text-accent block mb-3">02 — BING &amp; YANDEX</span>
+                    <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Bing IndexNow Integration</h3>
+                    <p class="text-[14px] text-ink2 leading-relaxed">Instantly alert Microsoft Bing, Yandex, and
+                      supporting search engines about new, deleted, or modified content via the IndexNow protocol.</p>
+                  </article>
+
+                  <div class="matrix-grid">
+                    <div class="matrix-cell">
+                      <span class="matrix-num">01 — GOOGLE</span>
+                      <h3>Google Indexing API</h3>
+                      <p>Submit up to 200 URLs daily directly to Google's indexing endpoint. Ideal for job postings,
+                        live streams, blogs, and time-sensitive updates.</p>
+                      <div
+                        class="grid grid-cols-1 md:grid-cols-2 bg-surface border border-line rounded-[14px] overflow-hidden shadow-sm">
+                        <article class="p-7 sm:p-8 border-b border-line md:border-r hover:bg-well/70 transition-colors">
+                          <span class="font-mono text-[11px] font-medium text-accent block mb-3">01 — GOOGLE</span>
+                          <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Google Indexing API</h3>
+                          <p class="text-[14px] text-ink2 leading-relaxed">Submit up to 200 URLs daily directly to
+                            Google's indexing endpoint. Ideal for job postings, live streams, blogs, and
+                            time-sensitive updates.</p>
+                        </article>
+                        <article
+                          class="p-7 sm:p-8 border-b md:border-b-0 border-line md:border-r hover:bg-well/70 transition-colors">
+                          <span class="font-mono text-[11px] font-medium text-accent block mb-3">03 — WORKSPACES</span>
+                          <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Multi-Profile Support</h3>
+                          <p class="text-[14px] text-ink2 leading-relaxed">Organize your domains, service account
+                            credentials, and indexing tasks by project, brand, or client. Switch environments directly
+                            in the sidebar.</p>
+                        </article>
+
+                        <article class="p-7 sm:p-8 border-b border-line hover:bg-well/70 transition-colors">
+                          <span class="font-mono text-[11px] font-medium text-accent block mb-3">02 — BING &amp;
+                            YANDEX</span>
+                          <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Bing IndexNow Integration
+                          </h3>
+                          <p class="text-[14px] text-ink2 leading-relaxed">Instantly alert Microsoft Bing, Yandex, and
+                            supporting search engines about new, deleted, or modified content via the IndexNow
+                            protocol.</p>
+                        </article>
+                        <article class="p-7 sm:p-8 hover:bg-well/70 transition-colors">
+                          <span class="font-mono text-[11px] font-medium text-accent block mb-3">04 — XML PARSER</span>
+                          <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Sitemap Auto-Parser</h3>
+                          <p class="text-[14px] text-ink2 leading-relaxed">Enter any sitemap URL, fetch it through our
+                            stateless CORS proxy, and extract every URL into a selectable batch ready for bulk dispatch.
+                          </p>
+                        </article>
+                      </div>
+                    </div>
+                </section>
+
+                <article
+                  class="p-7 sm:p-8 border-b md:border-b-0 border-line md:border-r hover:bg-well/70 transition-colors">
+                  <span class="font-mono text-[11px] font-medium text-accent block mb-3">03 —
+                    WORKSPACES</span>
+                  <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Multi-Profile Support
+                  </h3>
+                  <p class="text-[14px] text-ink2 leading-relaxed">Organize your domains, service account
+                    credentials, and indexing tasks by project, brand, or client. Switch environments directly
+                    in the sidebar.</p>
+                </article>
                 <!-- Privacy & Data Flow Section -->
                 <section class="border-b border-line py-16 sm:py-20" id="privacy">
                   <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
@@ -1230,6 +1395,153 @@
                         </ul>
                       </div>
 
+                      <article class="p-7 sm:p-8 hover:bg-well/70 transition-colors">
+                        <span class="font-mono text-[11px] font-medium text-accent block mb-3">04 — XML
+                          PARSER</span>
+                        <h3 class="font-display text-[19px] font-bold tracking-tight mb-2">Sitemap Auto-Parser</h3>
+                        <p class="text-[14px] text-ink2 leading-relaxed">Enter any sitemap URL, fetch it through our
+                          stateless CORS proxy, and extract every URL into a selectable batch ready for bulk
+                          dispatch.</p>
+                      </article>
+                    </div>
+                    <div class="matrix-cell">
+                      <span class="matrix-num">02 — BING &amp; YANDEX</span>
+                      <h3>Bing IndexNow Integration</h3>
+                      <p>Instantly alert Microsoft Bing, Yandex, and supporting search engines about new, deleted,
+                        or modified content via the IndexNow protocol.</p>
+                    </div>
+                    <div class="matrix-cell">
+                      <span class="matrix-num">03 — WORKSPACES</span>
+                      <h3>Multi-Profile Support</h3>
+                      <p>Organize your domains, service account credentials, and indexing tasks by project, brand,
+                        or client. Switch environments directly in the sidebar.</p>
+                    </div>
+                    <div class="matrix-cell">
+                      <span class="matrix-num">04 — XML PARSER</span>
+                      <h3>Sitemap Auto-Parser</h3>
+                      <p>Enter any sitemap URL, fetch it through our CORS-free proxy, and extract every URL into a
+                        selectable batch ready for bulk dispatch.</p>
+                    </div>
+                  </div>
+              </div>
+        </section>
+        </section>
+        <div class="lg:col-span-5">
+          <div
+            class="bg-surface border border-lineStrong rounded-[14px] p-6 font-mono text-[12px] shadow-[0_8px_24px_rgba(18,19,22,0.06)]">
+            <div
+              class="border border-accent/25 bg-accent/10 text-accent rounded-md px-4 py-3.5 text-center font-medium">
+              YOUR BROWSER<br />(LocalStorage + WebCrypto)
+            </div>
+            <div class="text-center text-ink3 py-2.5 text-[11px]">↓ Requests sent only when you submit</div>
+            <div class="border border-lineStrong bg-well text-ink rounded-md px-4 py-3.5 text-center font-medium">
+              GOOGLE / BING API<br />(Official API Endpoints)
+            </div>
+            <div class="text-center text-ink3 py-2.5 text-[11px]">↓ Status logged locally</div>
+            <div
+              class="border border-botanical/25 bg-botanical/10 text-botanical rounded-md px-4 py-3.5 text-center font-medium">
+              INDEXING COMPLETED ✓
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+      </section>
+
+      <!-- Privacy Architecture -->
+      <section class="section-block" id="privacy">
+        <div class="container">
+          <div class="privacy-grid">
+            <div class="privacy-left">
+              <div class="section-kicker">02 / Security Model</div>
+              <h2>Zero database. Transparent data flow.</h2>
+              <p>IndexPilot stores all profiles, API keys, and history in your browser's LocalStorage. We run zero
+                remote databases—your data only leaves your browser when you trigger an indexing request to Google
+                or Bing, or fetch a sitemap.</p>
+              <ul class="privacy-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17l-5-5" />
+                  </svg>
+                  <span><strong>No Database:</strong> Zero server-side storage or tracking.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17l-5-5" />
+                  </svg>
+                  <span><strong>Browser LocalStorage:</strong> Keys, domains, and logs stay on your device.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17l-5-5" />
+                  </svg>
+                  <span><strong>Direct &amp; Stateless Requests:</strong> Google calls are signed in-browser; Bing
+                    IndexNow &amp; sitemaps use a stateless CORS proxy.</span>
+                </li>
+              </ul>
+            </div>
+            <!-- Privacy & Data Flow Section -->
+            <section class="border-b border-line py-16 sm:py-20" id="privacy">
+              <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                  <div class="lg:col-span-7">
+                    <div class="font-mono text-[11px] font-medium tracking-[0.08em] uppercase text-accent mb-2">02 /
+                      Security Model</div>
+                    <h2
+                      class="font-display text-[28px] sm:text-[34px] font-bold tracking-[-0.025em] leading-tight mb-4">
+                      Zero database. Transparent data flow.</h2>
+                    <p class="text-[15px] text-ink2 leading-relaxed mb-6">
+                      IndexPilot stores all profiles, API keys, and history in your browser's LocalStorage. We run
+                      zero remote databases—your data only leaves your browser when you trigger an indexing request
+                      to Google or Bing, or fetch a sitemap.
+                    </p>
+                    <ul class="space-y-3 text-[14px] text-ink">
+                      <li class="flex items-start gap-2.5">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                          stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-botanical shrink-0 mt-1"
+                          aria-hidden="true">
+                          <polyline points="20 6 9 17l-5-5" />
+                        </svg>
+                        <span><strong>No Database:</strong> Zero server-side storage or tracking.</span>
+                      </li>
+                      <li class="flex items-start gap-2.5">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                          stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-botanical shrink-0 mt-1"
+                          aria-hidden="true">
+                          <polyline points="20 6 9 17l-5-5" />
+                        </svg>
+                        <span><strong>Browser LocalStorage:</strong> Keys, domains, and logs stay on your
+                          device.</span>
+                      </li>
+                      <li class="flex items-start gap-2.5">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                          stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-botanical shrink-0 mt-1"
+                          aria-hidden="true">
+                          <polyline points="20 6 9 17l-5-5" />
+                        </svg>
+                        <span><strong>Direct &amp; Stateless Requests:</strong> Google calls are signed in-browser;
+                          Bing IndexNow &amp; sitemaps use a stateless CORS proxy.</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <!-- FAQ Section -->
+                  <section class="py-16 sm:py-20" id="faq">
+                    <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
+                      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                        <div>
+                          <div class="font-mono text-[11px] font-medium tracking-[0.08em] uppercase text-accent mb-2">03
+                            / Reference</div>
+                          <h2
+                            class="font-display text-[28px] sm:text-[34px] font-bold tracking-[-0.025em] leading-tight">
+                            Frequently asked questions.</h2>
+                        </div>
+                        <p class="text-[14.5px] text-ink2 max-w-[420px]">Everything you need to know about IndexPilot,
+                          API quotas, and local-first privacy.</p>
+                      </div>
+
                       <div>
                         <div class="flow-diagram">
                           <div class="flow-box accent-box">
@@ -1265,112 +1577,60 @@
                           </div>
                         </div>
                       </div>
-                </section>
-          </section>
-
-          <!-- FAQ Section -->
-          <section class="section-block" id="faq" style="border-bottom:none">
-            <div class="container">
-              <div class="section-hd">
-                <div>
-                  <div class="section-kicker">03 / Reference</div>
-                  <h2>Frequently asked questions.</h2>
-                  <!-- FAQ Section -->
-                  <section class="py-16 sm:py-20" id="faq">
-                    <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
-                      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-                        <div>
-                          <div class="font-mono text-[11px] font-medium tracking-[0.08em] uppercase text-accent mb-2">03
-                            / Reference</div>
-                          <h2
-                            class="font-display text-[28px] sm:text-[34px] font-bold tracking-[-0.025em] leading-tight">
-                            Frequently asked questions.</h2>
-                        </div>
-                        <p class="text-[14.5px] text-ink2 max-w-[420px]">Everything you need to know about IndexPilot,
-                          API quotas, and local-first privacy.</p>
-                      </div>
-                      <p>Everything you need to know about IndexPilot, API quotas, and local-first privacy.</p>
-                    </div>
-
-                    <div class="faq-grid">
-                      <div class="faq-item">
-                        <h3>Is IndexPilot safe and private?</h3>
-                        <p>IndexPilot has no backend database and never stores your credentials on our servers. All API
-                          keys, settings, and history stay in your browser's LocalStorage, and requests are only sent
-                          out to Google or Bing when you submit URLs.</p>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                          <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
-                            <h3 class="font-display text-[16px] font-bold mb-2 text-ink">Is IndexPilot safe and private?
-                            </h3>
-                            <p class="text-[13.5px] text-ink2 leading-relaxed">IndexPilot has no backend database and
-                              never stores your credentials on our servers. All API keys, settings, and history stay in
-                              your browser's LocalStorage, and requests are only sent out to Google or Bing when you
-                              submit URLs.</p>
-                          </article>
-                          <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
-                            <h3 class="font-display text-[16px] font-bold mb-2 text-ink">How many URLs can I submit
-                              daily?</h3>
-                            <p class="text-[13.5px] text-ink2 leading-relaxed">Google Indexing API generally allows up
-                              to 200 URL submissions per day per project. Bing IndexNow allows up to 10,000 URLs per
-                              day.</p>
-                          </article>
-                          <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
-                            <h3 class="font-display text-[16px] font-bold mb-2 text-ink">Does IndexPilot cost anything?
-                            </h3>
-                            <p class="text-[13.5px] text-ink2 leading-relaxed">No, IndexPilot is entirely free and
-                              open-source. You can run it locally, deploy it to your own hosting provider, or use our
-                              hosted version.</p>
-                          </article>
-                          <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
-                            <h3 class="font-display text-[16px] font-bold mb-2 text-ink">What is the difference between
-                              Google Indexing API and IndexNow?</h3>
-                            <p class="text-[13.5px] text-ink2 leading-relaxed">Google Indexing API is a Google-specific
-                              API that crawls/indexes pages immediately. IndexNow is an open protocol used by Bing,
-                              Yandex, and Seznam to instantly index updated website content.</p>
-                          </article>
-                        </div>
-                        <div class="faq-item">
-                          <h3>How many URLs can I submit daily?</h3>
-                          <p>Google Indexing API generally allows up to 200 URL submissions per day per project. Bing
-                            IndexNow allows up to 10,000 URLs per day.</p>
-                        </div>
-                        <div class="faq-item">
-                          <h3>Does IndexPilot cost anything?</h3>
-                          <p>No, IndexPilot is entirely free and open-source. You can run it locally, deploy it to your
-                            own hosting provider, or use our hosted version.</p>
-                        </div>
-                        <div class="faq-item">
-                          <h3>What is the difference between Google Indexing API and IndexNow?</h3>
-                          <p>Google Indexing API is a Google-specific API that crawls/indexes pages immediately.
-                            IndexNow is an open protocol used by Bing, Yandex, and Seznam to instantly index updated
-                            website content.</p>
-                        </div>
-                      </div>
-                    </div>
                   </section>
-          </section>
-          </main>
+            </section>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
+                <h3 class="font-display text-[16px] font-bold mb-2 text-ink">Is IndexPilot safe and private?</h3>
+                <p class="text-[13.5px] text-ink2 leading-relaxed">IndexPilot has no backend database and never stores
+                  your credentials on our servers. All API keys, settings, and history stay in your browser's
+                  LocalStorage, and requests are only sent out to Google or Bing when you submit URLs.</p>
+              </article>
+              <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
+                <h3 class="font-display text-[16px] font-bold mb-2 text-ink">How many URLs can I submit daily?</h3>
+                <p class="text-[13.5px] text-ink2 leading-relaxed">Google Indexing API generally allows up to 200 URL
+                  submissions per day per project. Bing IndexNow allows up to 10,000 URLs per day.</p>
+              </article>
+              <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
+                <h3 class="font-display text-[16px] font-bold mb-2 text-ink">Does IndexPilot cost anything?</h3>
+                <p class="text-[13.5px] text-ink2 leading-relaxed">No, IndexPilot is entirely free and open-source. You
+                  can run it locally, deploy it to your own hosting provider, or use our hosted version.</p>
+              </article>
+              <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
+                <h3 class="font-display text-[16px] font-bold mb-2 text-ink">What is the difference between Google
+                  Indexing API and IndexNow?</h3>
+                <p class="text-[13.5px] text-ink2 leading-relaxed">Google Indexing API is a Google-specific API that
+                  crawls/indexes pages immediately. IndexNow is an open protocol used by Bing, Yandex, and Seznam to
+                  instantly index updated website content.</p>
+              </article>
+            </div>
+          </div>
+      </section>
+      </main>
 
-          <!-- Footer -->
-          <footer>
-            <div class="container">
-              <div class="footer-inner">
-                <a href="#" class="logo">
-                  <svg viewBox="0 0 32 32" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg"
-                    aria-hidden="true">
-                    <rect width="32" height="32" rx="7" fill="#121316" />
-                    <rect x="8" y="9" width="2.75" height="14" rx="1" fill="#F6F5F0" />
-                    <path d="M14.5 22.5L22.5 10.5M22.5 10.5H16.5M22.5 10.5V16.5" stroke="#F6F5F0" stroke-width="2.4"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                    <circle cx="22.5" cy="10.5" r="2.25" fill="#E04F26" />
-                  </svg>
-                  <span class="logo-text" style="font-size:16px">IndexPilot</span>
-                </a>
-                <div class="footer-meta">Developed by <a href="https://rahulbaberwal.com" target="_blank"
-                    rel="noopener noreferrer"
-                    style="color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;">Rahul
-                    Baberwal</a></div>
-                <div class="footer-meta">&copy; 2026 IndexPilot · Open Source</div>
+      <!-- FAQ Section -->
+      <section class="section-block" id="faq" style="border-bottom:none">
+        <div class="container">
+          <div class="section-hd">
+            <div>
+              <div class="section-kicker">03 / Reference</div>
+              <h2>Frequently asked questions.</h2>
+              <!-- FAQ Section -->
+              <section class="py-16 sm:py-20" id="faq">
+                <div class="max-w-[1160px] mx-auto px-5 sm:px-8">
+                  <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                      <div class="font-mono text-[11px] font-medium tracking-[0.08em] uppercase text-accent mb-2">03
+                        / Reference</div>
+                      <h2 class="font-display text-[28px] sm:text-[34px] font-bold tracking-[-0.025em] leading-tight">
+                        Frequently asked questions.</h2>
+                    </div>
+                    <p class="text-[14.5px] text-ink2 max-w-[420px]">Everything you need to know about IndexPilot,
+                      API quotas, and local-first privacy.</p>
+                  </div>
+                  <p>Everything you need to know about IndexPilot, API quotas, and local-first privacy.</p>
+                </div>
+                <!-- Footer -->
                 <footer class="border-t border-line bg-rail py-10">
                   <div
                     class="max-w-[1160px] mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -1388,6 +1648,104 @@
                   </div>
                 </footer>
 
+                <div class="faq-grid">
+                  <div class="faq-item">
+                    <h3>Is IndexPilot safe and private?</h3>
+                    <p>IndexPilot has no backend database and never stores your credentials on our servers. All API
+                      keys, settings, and history stay in your browser's LocalStorage, and requests are only sent
+                      out to Google or Bing when you submit URLs.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
+                        <h3 class="font-display text-[16px] font-bold mb-2 text-ink">Is IndexPilot safe and private?
+                        </h3>
+                        <p class="text-[13.5px] text-ink2 leading-relaxed">IndexPilot has no backend database and
+                          never stores your credentials on our servers. All API keys, settings, and history stay in
+                          your browser's LocalStorage, and requests are only sent out to Google or Bing when you
+                          submit URLs.</p>
+                      </article>
+                      <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
+                        <h3 class="font-display text-[16px] font-bold mb-2 text-ink">How many URLs can I submit
+                          daily?</h3>
+                        <p class="text-[13.5px] text-ink2 leading-relaxed">Google Indexing API generally allows up
+                          to 200 URL submissions per day per project. Bing IndexNow allows up to 10,000 URLs per
+                          day.</p>
+                      </article>
+                      <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
+                        <h3 class="font-display text-[16px] font-bold mb-2 text-ink">Does IndexPilot cost anything?
+                        </h3>
+                        <p class="text-[13.5px] text-ink2 leading-relaxed">No, IndexPilot is entirely free and
+                          open-source. You can run it locally, deploy it to your own hosting provider, or use our
+                          hosted version.</p>
+                      </article>
+                      <article class="bg-surface border border-line rounded-[10px] p-6 shadow-sm">
+                        <h3 class="font-display text-[16px] font-bold mb-2 text-ink">What is the difference between
+                          Google Indexing API and IndexNow?</h3>
+                        <p class="text-[13.5px] text-ink2 leading-relaxed">Google Indexing API is a Google-specific
+                          API that crawls/indexes pages immediately. IndexNow is an open protocol used by Bing,
+                          Yandex, and Seznam to instantly index updated website content.</p>
+                      </article>
+                    </div>
+                    <div class="faq-item">
+                      <h3>How many URLs can I submit daily?</h3>
+                      <p>Google Indexing API generally allows up to 200 URL submissions per day per project. Bing
+                        IndexNow allows up to 10,000 URLs per day.</p>
+                    </div>
+                    <div class="faq-item">
+                      <h3>Does IndexPilot cost anything?</h3>
+                      <p>No, IndexPilot is entirely free and open-source. You can run it locally, deploy it to your
+                        own hosting provider, or use our hosted version.</p>
+                    </div>
+                    <div class="faq-item">
+                      <h3>What is the difference between Google Indexing API and IndexNow?</h3>
+                      <p>Google Indexing API is a Google-specific API that crawls/indexes pages immediately.
+                        IndexNow is an open protocol used by Bing, Yandex, and Seznam to instantly index updated
+                        website content.</p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+      </section>
+      </main>
+
+      <!-- Footer -->
+      <footer>
+        <div class="container">
+          <div class="footer-inner">
+            <a href="#" class="logo">
+              <svg viewBox="0 0 32 32" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true">
+                <rect width="32" height="32" rx="7" fill="#121316" />
+                <rect x="8" y="9" width="2.75" height="14" rx="1" fill="#F6F5F0" />
+                <path d="M14.5 22.5L22.5 10.5M22.5 10.5H16.5M22.5 10.5V16.5" stroke="#F6F5F0" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="22.5" cy="10.5" r="2.25" fill="#E04F26" />
+              </svg>
+              <span class="logo-text" style="font-size:16px">IndexPilot</span>
+            </a>
+            <div class="footer-meta">Developed by <a href="https://rahulbaberwal.com" target="_blank"
+                rel="noopener noreferrer"
+                style="color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;">Rahul
+                Baberwal</a></div>
+            <div class="footer-meta">&copy; 2026 IndexPilot · Open Source</div>
+            <footer class="border-t border-line bg-rail py-10">
+              <div
+                class="max-w-[1160px] mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <a href="/" class="flex items-center gap-2 text-ink no-underline">
+                  <img src="/logo.png" alt="IndexPilot Logo" width="26" height="26"
+                    class="w-[26px] h-[26px] rounded-[6px] object-cover border border-lineStrong" />
+                  <span class="font-display text-[16px] font-bold tracking-tight">IndexPilot</span>
+                </a>
+                <div class="font-mono text-[12px] text-ink3">
+                  Developed by <a href="https://rahulbaberwal.com" target="_blank" rel="noopener noreferrer"
+                    class="text-ink font-semibold underline underline-offset-4 hover:text-accent transition-colors">Rahul
+                    Baberwal</a>
+                </div>
+                <div class="font-mono text-[12px] text-ink3">&copy; 2026 IndexPilot · Open Source</div>
+              </div>
+            </footer>
+
   </body>
+
+</body>
 
 </html>
