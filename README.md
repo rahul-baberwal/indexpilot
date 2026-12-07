@@ -20,7 +20,7 @@ npm start
 - **Bing CORS fix** — IndexNow requests proxied through local server
 - **Submission history** — every request saved to localStorage, grouped by day with timestamps
 - **localStorage persistence** — profiles, sites, keys, and history all saved locally; no database needed
-- **Premium dark UI** — Syne + DM Sans typography, gradient accents, grain overlay
+- **Swiss Dispatch UI** — Warm alabaster & signal vermilion aesthetic with `Bricolage Grotesque`, `Plus Jakarta Sans`, and `JetBrains Mono`
 
 ---
 
@@ -58,9 +58,9 @@ indexer-v2/
 
 ---
 
-## Data storage
+## Data storage & Privacy
 
-Everything is stored in your browser's `localStorage`:
+IndexPilot has **no backend database** and never stores your credentials, domains, or history on a server. Everything is persisted in your browser's `localStorage`:
 
 | Key | Contents |
 |-----|----------|
@@ -69,7 +69,13 @@ Everything is stored in your browser's `localStorage`:
 | `ip_history` | Submission log (up to 2000 entries) |
 | `ip_active` | Currently active site id |
 
-Keys are stored as-is in localStorage. For production use, consider encrypting them or using a secrets manager.
+### What leaves your browser?
+Data is only transmitted externally when you actively trigger an action:
+- **Google Indexing API**: Your browser signs a short-lived JWT using WebCrypto and sends requests directly to `oauth2.googleapis.com` and `indexing.googleapis.com`.
+- **Bing IndexNow**: Requests (host, IndexNow key, and URL list) are forwarded through the stateless `/proxy/indexnow` endpoint to `api.indexnow.org` to avoid browser CORS restrictions.
+- **Sitemap Fetch**: The sitemap URL is fetched through the stateless `/proxy/sitemap` endpoint to avoid browser CORS restrictions.
+
+Keys are stored as-is in `localStorage`. For shared or production environments, consider encrypting them or using a secrets manager.
 
 ---
 
@@ -86,3 +92,7 @@ PORT=8080 node server.js
 ```
 
 Each team member's browser has their own localStorage, so profiles/keys are per-user.
+
+---
+
+Developed by [Rahul Baberwal](https://rahulbaberwal.com)
